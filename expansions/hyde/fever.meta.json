@@ -1,0 +1,23 @@
+{
+  "dataset": "fever",
+  "prompt_id": "fever",
+  "prompt_template": "Please write a passage from Wikipedia to verify or refute the claim.\nClaim: {query}\nPassage:",
+  "prompt_sha1": "4741323af3e7e908fdae361f04a0ad87b82c1f1c",
+  "model": "qwen2.5:3b-instruct",
+  "ollama_version": "0.40.16",
+  "temperature": 0.7,
+  "max_new_tokens": 160,
+  "num_passages": 4,
+  "workers": 2,
+  "config_snapshot": {
+    "backend": "ollama",
+    "model": "qwen2.5:3b-instruct",
+    "host": "http://localhost:11434",
+    "num_passages": 4,
+    "max_new_tokens": 160,
+    "temperature": 0.7,
+    "workers": 2,
+    "prompts_version": "v1"
+  },
+  "created_utc": "2026-11-29T17:29:12.580764+00:00"
+}

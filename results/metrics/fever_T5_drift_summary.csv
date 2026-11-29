@@ -1,0 +1,25 @@
+dataset,retriever,stage,feedback,wins_vs_F0,losses_vs_F0,ties_vs_F0,win_loss_ratio
+fever,bm25,First-Stage,F1,50,42,108,1.1904761904761905
+fever,bm25,First-Stage,F2,39,23,138,1.6956521739130435
+fever,bm25,First-Stage,F3,78,24,98,3.25
+fever,bm25,First-Stage,F4,70,14,116,5.0
+fever,bm25,First-Stage,F5,60,8,132,7.5
+fever,bm25,First-Stage,F6,76,40,84,1.9
+fever,qld,First-Stage,F1,32,60,108,0.5333333333333333
+fever,qld,First-Stage,F2,25,30,145,0.8333333333333334
+fever,qld,First-Stage,F3,65,50,85,1.3
+fever,qld,First-Stage,F4,64,26,110,2.4615384615384617
+fever,qld,First-Stage,F5,60,17,123,3.5294117647058822
+fever,qld,First-Stage,F6,61,59,80,1.0338983050847457
+fever,bm25,Reranked Depth 100,F1,4,10,186,0.4
+fever,bm25,Reranked Depth 100,F2,3,6,191,0.5
+fever,bm25,Reranked Depth 100,F3,17,7,176,2.4285714285714284
+fever,bm25,Reranked Depth 100,F4,10,7,183,1.4285714285714286
+fever,bm25,Reranked Depth 100,F5,7,7,186,1.0
+fever,bm25,Reranked Depth 100,F6,27,10,163,2.7
+fever,qld,Reranked Depth 100,F1,8,15,177,0.5333333333333333
+fever,qld,Reranked Depth 100,F2,4,13,183,0.3076923076923077
+fever,qld,Reranked Depth 100,F3,16,14,170,1.1428571428571428
+fever,qld,Reranked Depth 100,F4,11,8,181,1.375
+fever,qld,Reranked Depth 100,F5,5,4,191,1.25
+fever,qld,Reranked Depth 100,F6,22,18,160,1.2222222222222223

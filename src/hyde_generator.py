@@ -48,6 +48,11 @@ PROMPT_TEMPLATES: Dict[str, str] = {
         "Question: {query}\n"
         "Passage:"
     ),
+    "fever": (
+        "Please write a passage from Wikipedia to verify or refute the claim.\n"
+        "Claim: {query}\n"
+        "Passage:"
+    ),
 }
 
 

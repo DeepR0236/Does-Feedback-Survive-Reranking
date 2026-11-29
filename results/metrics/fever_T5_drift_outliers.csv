@@ -1,0 +1,361 @@
+dataset,retriever,stage,feedback,type,rank,qid,query_claim,F0_nDCG10,feedback_nDCG10,delta
+fever,bm25,First-Stage,F1,loss,1,56574,Jack Dylan Grazer's parents are Princess Oriana and Fox Mulder.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F1,loss,2,219173,Species distribution can be understood through only through speciation.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F1,loss,3,151226,The Raven (2012 film) was unreleased in Europe.,1.0,0.3010299956639812,-0.6989700043360187
+fever,bm25,First-Stage,F1,loss,4,58206,The Raven (2012 film) is unreleased.,1.0,0.3562071871080222,-0.6437928128919779
+fever,bm25,First-Stage,F1,loss,5,1606,Personality is affected by the development of social relationships.,1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F1,loss,6,7757,Ragtime is the final film appearance of James Cagney.,1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F1,loss,7,46582,Shannon Lee was born in 1234.,1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F1,loss,8,87456,Maggie Q played a role in Nikita.,1.0,0.430676558073393,-0.569323441926607
+fever,bm25,First-Stage,F1,loss,9,184304,Vera Wang was born on June 8.,1.0,0.430676558073393,-0.569323441926607
+fever,bm25,First-Stage,F1,loss,10,17907,Konidela Production Company was disestablished by an actor.,1.0,0.5,-0.5
+fever,bm25,First-Stage,F1,win,1,58661,Yugoslavia was outside Southeast Europe.,0.3333333333333333,1.0,0.6666666666666667
+fever,bm25,First-Stage,F1,win,2,17334,Chris Benoit died in June 2001.,0.3333333333333333,1.0,0.6666666666666667
+fever,bm25,First-Stage,F1,win,3,74311,GLOW has one episode.,0.3868528072345416,1.0,0.6131471927654584
+fever,bm25,First-Stage,F1,win,4,39670,Malta has an authorized religion.,0.3868528072345416,1.0,0.6131471927654584
+fever,bm25,First-Stage,F1,win,5,152682,Brown University's main campus is located in Providence.,0.430676558073393,1.0,0.569323441926607
+fever,bm25,First-Stage,F2,loss,1,151226,The Raven (2012 film) was unreleased in Europe.,1.0,0.3010299956639812,-0.6989700043360187
+fever,bm25,First-Stage,F2,loss,2,219173,Species distribution can be understood through only through speciation.,1.0,0.3010299956639812,-0.6989700043360187
+fever,bm25,First-Stage,F2,loss,3,58206,The Raven (2012 film) is unreleased.,1.0,0.3333333333333333,-0.6666666666666667
+fever,bm25,First-Stage,F2,loss,4,137094,Elizabeth of York's uncle was Richard III.,1.0,0.5,-0.5
+fever,bm25,First-Stage,F2,loss,5,154812,Harry Fraud was unable to graduate high school.,1.0,0.5,-0.5
+fever,bm25,First-Stage,F2,loss,6,169315,Hammer Film Productions produced Let Me In in 2010.,1.0,0.5,-0.5
+fever,bm25,First-Stage,F2,loss,7,35833,There is a musician name Johnny Van Zant.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F2,loss,8,85780,Ice-T began his career as a rapper in the 1970s.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F2,loss,9,87456,Maggie Q played a role in Nikita.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F2,loss,10,127482,Gotham premiered in 2015.,0.3154648767857287,0.0,-0.3154648767857287
+fever,bm25,First-Stage,F2,win,1,74311,GLOW has one episode.,0.3868528072345416,1.0,0.6131471927654584
+fever,bm25,First-Stage,F2,win,2,207669,Andrew Carnegie has a 1889 article proclaiming ``The Gospel of Wealth''.,0.6309297535714575,1.0,0.36907024642854247
+fever,bm25,First-Stage,F2,win,3,157426,Scaramouche is not a character in commedia dell'arte.,0.6309297535714575,1.0,0.36907024642854247
+fever,bm25,First-Stage,F2,win,4,134119,Amy Winehouse died in July 2011.,0.6309297535714575,1.0,0.36907024642854247
+fever,bm25,First-Stage,F2,win,5,49451,A. P. J. Abdul Kalam was supported by an Indian political party.,0.6309297535714575,1.0,0.36907024642854247
+fever,bm25,First-Stage,F3,loss,1,1606,Personality is affected by the development of social relationships.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F3,loss,2,46582,Shannon Lee was born in 1234.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F3,loss,3,66240,Proponents of globalism tend to advocate for changes in international policy.,0.6309297535714575,0.0,-0.6309297535714575
+fever,bm25,First-Stage,F3,loss,4,976,Doug Petrie has yet to appear on the web.,1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F3,loss,5,142854,One True Thing was directed by an American producer.,0.6131471927654584,0.0,-0.6131471927654584
+fever,bm25,First-Stage,F3,loss,6,151226,The Raven (2012 film) was unreleased in Europe.,1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F3,loss,7,156204,Ron Dennis isn't an owner.,1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F3,loss,8,154812,Harry Fraud was unable to graduate high school.,1.0,0.430676558073393,-0.569323441926607
+fever,bm25,First-Stage,F3,loss,9,165686,American Idol (season 8) had Randy Jackson as a contestant.,1.0,0.430676558073393,-0.569323441926607
+fever,bm25,First-Stage,F3,loss,10,137094,Elizabeth of York's uncle was Richard III.,1.0,0.5,-0.5
+fever,bm25,First-Stage,F3,win,1,203053,Akon is a singer.,0.0,1.0,1.0
+fever,bm25,First-Stage,F3,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,bm25,First-Stage,F3,win,3,191654,Ang Lee doesn't know how to write.,0.0,1.0,1.0
+fever,bm25,First-Stage,F3,win,4,182051,The Fly was first released in 1999.,0.0,1.0,1.0
+fever,bm25,First-Stage,F3,win,5,164102,2014 was when Annie was released.,0.0,1.0,1.0
+fever,bm25,First-Stage,F4,loss,1,1606,Personality is affected by the development of social relationships.,1.0,0.3333333333333333,-0.6666666666666667
+fever,bm25,First-Stage,F4,loss,2,154072,Honeymoon is Lana Del Rey's fifth album.,1.0,0.5,-0.5
+fever,bm25,First-Stage,F4,loss,3,156204,Ron Dennis isn't an owner.,1.0,0.6131471927654584,-0.38685280723454163
+fever,bm25,First-Stage,F4,loss,4,87456,Maggie Q played a role in Nikita.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F4,loss,5,124719,Louie (season 1) is a comedy-drama television show.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F4,loss,6,137094,Elizabeth of York's uncle was Richard III.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F4,loss,7,142854,One True Thing was directed by an American producer.,0.6131471927654584,0.3868528072345416,-0.2262943855309168
+fever,bm25,First-Stage,F4,loss,8,66240,Proponents of globalism tend to advocate for changes in international policy.,0.6309297535714575,0.430676558073393,-0.20025319549806453
+fever,bm25,First-Stage,F4,loss,9,13928,NXT Tag Team Championship was produced by the WWE on the developmental brand NXT.,0.6309297535714575,0.5,-0.13092975357145753
+fever,bm25,First-Stage,F4,loss,10,122343,A Good Day to Die Hard was written entirely by Josh Groban.,0.6309297535714575,0.5,-0.13092975357145753
+fever,bm25,First-Stage,F4,win,1,203053,Akon is a singer.,0.0,1.0,1.0
+fever,bm25,First-Stage,F4,win,2,191654,Ang Lee doesn't know how to write.,0.0,1.0,1.0
+fever,bm25,First-Stage,F4,win,3,136335,Chris Paul is an Olympic gold winner.,0.0,1.0,1.0
+fever,bm25,First-Stage,F4,win,4,69035,"A U.S. state is Phoenix, Arizona.",0.0,1.0,1.0
+fever,bm25,First-Stage,F4,win,5,47812,Jimi Hendrix served in the army.,0.0,1.0,1.0
+fever,bm25,First-Stage,F5,loss,1,87456,Maggie Q played a role in Nikita.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F5,loss,2,154072,Honeymoon is Lana Del Rey's fifth album.,1.0,0.6309297535714575,-0.36907024642854247
+fever,bm25,First-Stage,F5,loss,3,156204,Ron Dennis isn't an owner.,1.0,0.8503449055347546,-0.1496550944652454
+fever,bm25,First-Stage,F5,loss,4,66240,Proponents of globalism tend to advocate for changes in international policy.,0.6309297535714575,0.5,-0.13092975357145753
+fever,bm25,First-Stage,F5,loss,5,122343,A Good Day to Die Hard was written entirely by Josh Groban.,0.6309297535714575,0.5,-0.13092975357145753
+fever,bm25,First-Stage,F5,loss,6,68282,Daredevil is based on the Marvel Comics character of the same name.,0.3562071871080222,0.3333333333333333,-0.022873853774688868
+fever,bm25,First-Stage,F5,loss,7,222169,Rehab was awarded in 2011.,0.3562071871080222,0.3333333333333333,-0.022873853774688868
+fever,bm25,First-Stage,F5,loss,8,88914,The United States dollar is used in territory owned by the United Kingdom.,0.6131471927654584,0.5912352048230277,-0.021911987942430655
+fever,bm25,First-Stage,F5,loss,9,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,bm25,First-Stage,F5,loss,10,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,bm25,First-Stage,F5,win,1,136335,Chris Paul is an Olympic gold winner.,0.0,1.0,1.0
+fever,bm25,First-Stage,F5,win,2,69035,"A U.S. state is Phoenix, Arizona.",0.0,1.0,1.0
+fever,bm25,First-Stage,F5,win,3,11146,Benzodiazepine is a type of medicine.,0.0,1.0,1.0
+fever,bm25,First-Stage,F5,win,4,127482,Gotham premiered in 2015.,0.3154648767857287,1.0,0.6845351232142713
+fever,bm25,First-Stage,F5,win,5,47812,Jimi Hendrix served in the army.,0.0,0.6309297535714575,0.6309297535714575
+fever,bm25,First-Stage,F6,loss,1,976,Doug Petrie has yet to appear on the web.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,2,1606,Personality is affected by the development of social relationships.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,3,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,4,46582,Shannon Lee was born in 1234.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,5,110534,Shannon Lee is French.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,6,151226,The Raven (2012 film) was unreleased in Europe.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,7,154812,Harry Fraud was unable to graduate high school.,1.0,0.0,-1.0
+fever,bm25,First-Stage,F6,loss,8,66240,Proponents of globalism tend to advocate for changes in international policy.,0.6309297535714575,0.0,-0.6309297535714575
+fever,bm25,First-Stage,F6,loss,9,89014,"GLOW was not released on June 23, 2017.",1.0,0.3868528072345416,-0.6131471927654584
+fever,bm25,First-Stage,F6,loss,10,142854,One True Thing was directed by an American producer.,0.6131471927654584,0.0,-0.6131471927654584
+fever,bm25,First-Stage,F6,win,1,203053,Akon is a singer.,0.0,1.0,1.0
+fever,bm25,First-Stage,F6,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,bm25,First-Stage,F6,win,3,191654,Ang Lee doesn't know how to write.,0.0,1.0,1.0
+fever,bm25,First-Stage,F6,win,4,182051,The Fly was first released in 1999.,0.0,1.0,1.0
+fever,bm25,First-Stage,F6,win,5,136335,Chris Paul is an Olympic gold winner.,0.0,1.0,1.0
+fever,qld,First-Stage,F1,loss,1,219173,Species distribution can be understood through only through speciation.,1.0,0.0,-1.0
+fever,qld,First-Stage,F1,loss,2,37923,The Incredibles 2 is a movie.,1.0,0.2890648263178879,-0.7109351736821121
+fever,qld,First-Stage,F1,loss,3,17907,Konidela Production Company was disestablished by an actor.,1.0,0.3333333333333333,-0.6666666666666667
+fever,qld,First-Stage,F1,loss,4,5080,The Times began printing before or during 1785.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F1,loss,5,116129,Salt River Valley is a river valley that contains the Phoenix metropolitan area.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F1,loss,6,152682,Brown University's main campus is located in Providence.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F1,loss,7,154812,Harry Fraud was unable to graduate high school.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F1,loss,8,7757,Ragtime is the final film appearance of James Cagney.,1.0,0.430676558073393,-0.569323441926607
+fever,qld,First-Stage,F1,loss,9,56574,Jack Dylan Grazer's parents are Princess Oriana and Fox Mulder.,1.0,0.430676558073393,-0.569323441926607
+fever,qld,First-Stage,F1,loss,10,85780,Ice-T began his career as a rapper in the 1970s.,1.0,0.430676558073393,-0.569323441926607
+fever,qld,First-Stage,F1,win,1,68282,Daredevil is based on the Marvel Comics character of the same name.,0.3154648767857287,1.0,0.6845351232142713
+fever,qld,First-Stage,F1,win,2,84737,Ian Gillan is only Japanese.,0.3333333333333333,1.0,0.6666666666666667
+fever,qld,First-Stage,F1,win,3,58661,Yugoslavia was outside Southeast Europe.,0.3868528072345416,1.0,0.6131471927654584
+fever,qld,First-Stage,F1,win,4,203053,Akon is a singer.,0.5,1.0,0.5
+fever,qld,First-Stage,F1,win,5,54907,Jamie Lee Curtis has no mother.,0.5,1.0,0.5
+fever,qld,First-Stage,F2,loss,1,37923,The Incredibles 2 is a movie.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F2,loss,2,219173,Species distribution can be understood through only through speciation.,1.0,0.5,-0.5
+fever,qld,First-Stage,F2,loss,3,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,0.430676558073393,0.0,-0.430676558073393
+fever,qld,First-Stage,F2,loss,4,122343,A Good Day to Die Hard was written entirely by Josh Groban.,0.430676558073393,0.0,-0.430676558073393
+fever,qld,First-Stage,F2,loss,5,10674,Manchester United F.C. was the world's highest-earning football club for a season.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F2,loss,6,17907,Konidela Production Company was disestablished by an actor.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F2,loss,7,222169,Rehab was awarded in 2011.,0.3333333333333333,0.0,-0.3333333333333333
+fever,qld,First-Stage,F2,loss,8,13928,NXT Tag Team Championship was produced by the WWE on the developmental brand NXT.,0.3154648767857287,0.0,-0.3154648767857287
+fever,qld,First-Stage,F2,loss,9,69035,"A U.S. state is Phoenix, Arizona.",0.3154648767857287,0.0,-0.3154648767857287
+fever,qld,First-Stage,F2,loss,10,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.3010299956639812,0.0,-0.3010299956639812
+fever,qld,First-Stage,F2,win,1,11146,Benzodiazepine is a type of medicine.,0.0,0.5,0.5
+fever,qld,First-Stage,F2,win,2,198066,Story of My Life was recorded by an English Irish band.,0.6309297535714575,1.0,0.36907024642854247
+fever,qld,First-Stage,F2,win,3,107699,Floyd Mayweather Jr. is incapable of boxing.,0.6309297535714575,1.0,0.36907024642854247
+fever,qld,First-Stage,F2,win,4,47812,Jimi Hendrix served in the army.,0.6309297535714575,1.0,0.36907024642854247
+fever,qld,First-Stage,F2,win,5,157426,Scaramouche is not a character in commedia dell'arte.,0.0,0.3154648767857287,0.3154648767857287
+fever,qld,First-Stage,F3,loss,1,976,Doug Petrie has yet to appear on the web.,1.0,0.0,-1.0
+fever,qld,First-Stage,F3,loss,2,110534,Shannon Lee is French.,1.0,0.0,-1.0
+fever,qld,First-Stage,F3,loss,3,154812,Harry Fraud was unable to graduate high school.,1.0,0.0,-1.0
+fever,qld,First-Stage,F3,loss,4,39670,Malta has an authorized religion.,0.6309297535714575,0.0,-0.6309297535714575
+fever,qld,First-Stage,F3,loss,5,46582,Shannon Lee was born in 1234.,0.6309297535714575,0.0,-0.6309297535714575
+fever,qld,First-Stage,F3,loss,6,198066,Story of My Life was recorded by an English Irish band.,0.6309297535714575,0.0,-0.6309297535714575
+fever,qld,First-Stage,F3,loss,7,85780,Ice-T began his career as a rapper in the 1970s.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F3,loss,8,89014,"GLOW was not released on June 23, 2017.",1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F3,loss,9,116129,Salt River Valley is a river valley that contains the Phoenix metropolitan area.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F3,loss,10,139097,There was a film where Josh Hutcherson was in a lead role.,1.0,0.3868528072345416,-0.6131471927654584
+fever,qld,First-Stage,F3,win,1,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,qld,First-Stage,F3,win,2,191654,Ang Lee doesn't know how to write.,0.0,1.0,1.0
+fever,qld,First-Stage,F3,win,3,69536,Shape of You was number one on the US Billboard Hot 100 chart.,0.0,1.0,1.0
+fever,qld,First-Stage,F3,win,4,57635,Alex Jones is a baboon at the Central Park Zoo.,0.0,1.0,1.0
+fever,qld,First-Stage,F3,win,5,11146,Benzodiazepine is a type of medicine.,0.0,1.0,1.0
+fever,qld,First-Stage,F4,loss,1,116129,Salt River Valley is a river valley that contains the Phoenix metropolitan area.,1.0,0.430676558073393,-0.569323441926607
+fever,qld,First-Stage,F4,loss,2,165686,American Idol (season 8) had Randy Jackson as a contestant.,1.0,0.430676558073393,-0.569323441926607
+fever,qld,First-Stage,F4,loss,3,110534,Shannon Lee is French.,1.0,0.5,-0.5
+fever,qld,First-Stage,F4,loss,4,154812,Harry Fraud was unable to graduate high school.,1.0,0.5,-0.5
+fever,qld,First-Stage,F4,loss,5,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,0.430676558073393,0.0,-0.430676558073393
+fever,qld,First-Stage,F4,loss,6,122343,A Good Day to Die Hard was written entirely by Josh Groban.,0.430676558073393,0.0,-0.430676558073393
+fever,qld,First-Stage,F4,loss,7,160597,Robert Singer (producer) turned down directing Supernatural to direct for One Tree Hill.,0.430676558073393,0.0,-0.430676558073393
+fever,qld,First-Stage,F4,loss,8,66240,Proponents of globalism tend to advocate for changes in international policy.,0.3868528072345416,0.0,-0.3868528072345416
+fever,qld,First-Stage,F4,loss,9,37923,The Incredibles 2 is a movie.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F4,loss,10,85780,Ice-T began his career as a rapper in the 1970s.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F4,win,1,164102,2014 was when Annie was released.,0.0,1.0,1.0
+fever,qld,First-Stage,F4,win,2,11146,Benzodiazepine is a type of medicine.,0.0,1.0,1.0
+fever,qld,First-Stage,F4,win,3,58206,The Raven (2012 film) is unreleased.,0.2890648263178879,1.0,0.7109351736821121
+fever,qld,First-Stage,F4,win,4,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.3010299956639812,1.0,0.6989700043360187
+fever,qld,First-Stage,F4,win,5,84737,Ian Gillan is only Japanese.,0.3333333333333333,1.0,0.6666666666666667
+fever,qld,First-Stage,F5,loss,1,165686,American Idol (season 8) had Randy Jackson as a contestant.,1.0,0.5,-0.5
+fever,qld,First-Stage,F5,loss,2,66240,Proponents of globalism tend to advocate for changes in international policy.,0.3868528072345416,0.0,-0.3868528072345416
+fever,qld,First-Stage,F5,loss,3,116129,Salt River Valley is a river valley that contains the Phoenix metropolitan area.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F5,loss,4,154812,Harry Fraud was unable to graduate high school.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F5,loss,5,169316,Hammer Film Productions produced Let Me In in 2011.,1.0,0.6309297535714575,-0.36907024642854247
+fever,qld,First-Stage,F5,loss,6,142854,One True Thing was directed by an American producer.,0.3065735963827292,0.0,-0.3065735963827292
+fever,qld,First-Stage,F5,loss,7,148121,"Pink died on September 8, 1979.",0.5,0.3562071871080222,-0.14379281289197782
+fever,qld,First-Stage,F5,loss,8,83,Honeymoon is the third major-label record by Lana Del Rey.,0.6309297535714575,0.5,-0.13092975357145753
+fever,qld,First-Stage,F5,loss,9,160597,Robert Singer (producer) turned down directing Supernatural to direct for One Tree Hill.,0.430676558073393,0.3010299956639812,-0.1296465624094118
+fever,qld,First-Stage,F5,loss,10,122343,A Good Day to Die Hard was written entirely by Josh Groban.,0.430676558073393,0.3333333333333333,-0.09734322474005969
+fever,qld,First-Stage,F5,win,1,11146,Benzodiazepine is a type of medicine.,0.0,1.0,1.0
+fever,qld,First-Stage,F5,win,2,27461,MS-13 is a car.,0.3562071871080222,1.0,0.6437928128919779
+fever,qld,First-Stage,F5,win,3,164102,2014 was when Annie was released.,0.0,0.6309297535714575,0.6309297535714575
+fever,qld,First-Stage,F5,win,4,127482,Gotham premiered in 2015.,0.3868528072345416,1.0,0.6131471927654584
+fever,qld,First-Stage,F5,win,5,172308,Scream 2 was made in the 20th century.,0.5,1.0,0.5
+fever,qld,First-Stage,F6,loss,1,976,Doug Petrie has yet to appear on the web.,1.0,0.0,-1.0
+fever,qld,First-Stage,F6,loss,2,89014,"GLOW was not released on June 23, 2017.",1.0,0.0,-1.0
+fever,qld,First-Stage,F6,loss,3,110534,Shannon Lee is French.,1.0,0.0,-1.0
+fever,qld,First-Stage,F6,loss,4,115320,There is a music video called Touch My Body.,1.0,0.0,-1.0
+fever,qld,First-Stage,F6,loss,5,154812,Harry Fraud was unable to graduate high school.,1.0,0.0,-1.0
+fever,qld,First-Stage,F6,loss,6,164419,Carey Hayes is an Indian producer.,1.0,0.0,-1.0
+fever,qld,First-Stage,F6,loss,7,139097,There was a film where Josh Hutcherson was in a lead role.,1.0,0.3562071871080222,-0.6437928128919779
+fever,qld,First-Stage,F6,loss,8,39670,Malta has an authorized religion.,0.6309297535714575,0.0,-0.6309297535714575
+fever,qld,First-Stage,F6,loss,9,46582,Shannon Lee was born in 1234.,0.6309297535714575,0.0,-0.6309297535714575
+fever,qld,First-Stage,F6,loss,10,77359,The Winds of Winter book six in a series of novels.,0.6309297535714575,0.0,-0.6309297535714575
+fever,qld,First-Stage,F6,win,1,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,qld,First-Stage,F6,win,2,191654,Ang Lee doesn't know how to write.,0.0,1.0,1.0
+fever,qld,First-Stage,F6,win,3,57635,Alex Jones is a baboon at the Central Park Zoo.,0.0,1.0,1.0
+fever,qld,First-Stage,F6,win,4,11146,Benzodiazepine is a type of medicine.,0.0,1.0,1.0
+fever,qld,First-Stage,F6,win,5,187574,Dan Brown is illiterate.,0.0,0.7246262544989281,0.7246262544989281
+fever,bm25,Reranked Depth 100,F1,loss,1,56574,Jack Dylan Grazer's parents are Princess Oriana and Fox Mulder.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F1,loss,2,136335,Chris Paul is an Olympic gold winner.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F1,loss,3,192034,American Library Association is the smallest of its kind.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F1,loss,4,45522,Watchmen is a dark satirical and dystopian take on the French Revolution.,0.8175295903539445,0.6131471927654584,-0.2043823975884861
+fever,bm25,Reranked Depth 100,F1,loss,5,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1772392867840477,0.0,-0.1772392867840477
+fever,bm25,Reranked Depth 100,F1,loss,6,53076,Cambridgeshire is outside England.,0.6049306994552042,0.4692787260227564,-0.13565197343244778
+fever,bm25,Reranked Depth 100,F1,loss,7,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,bm25,Reranked Depth 100,F1,loss,8,195943,The Hyksos' least important deity was Baal.,0.3868528072345416,0.3562071871080222,-0.03064562012651939
+fever,bm25,Reranked Depth 100,F1,loss,9,111151,Hinduism contains the Yoga philosophy.,0.2640681225725909,0.2371977127692962,-0.026870409803294693
+fever,bm25,Reranked Depth 100,F1,loss,10,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5802792108518124,0.5714285040141098,-0.008850706837702615
+fever,bm25,Reranked Depth 100,F1,win,1,101883,Robert Singer (producer) wrote for a tv show.,0.0,0.6131471927654584,0.6131471927654584
+fever,bm25,Reranked Depth 100,F1,win,2,195229,Kevin Bacon appeared in a film Barry Levinson directed.,0.6131471927654584,0.8065735963827293,0.19342640361727093
+fever,bm25,Reranked Depth 100,F1,win,3,97752,"In 1966, George Harrison got married for the first time.",0.3010299956639812,0.430676558073393,0.1296465624094118
+fever,bm25,Reranked Depth 100,F1,win,4,164896,Hezbollah received a type of support from Syria.,0.2890648263178879,0.3010299956639812,0.011965169346093318
+fever,bm25,Reranked Depth 100,F1,win,5,223487,The Prague Castle is a tourist attraction.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F2,loss,1,136335,Chris Paul is an Olympic gold winner.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F2,loss,2,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1772392867840477,0.0,-0.1772392867840477
+fever,bm25,Reranked Depth 100,F2,loss,3,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,bm25,Reranked Depth 100,F2,loss,4,195943,The Hyksos' least important deity was Baal.,0.3868528072345416,0.3562071871080222,-0.03064562012651939
+fever,bm25,Reranked Depth 100,F2,loss,5,111151,Hinduism contains the Yoga philosophy.,0.2640681225725909,0.2371977127692962,-0.026870409803294693
+fever,bm25,Reranked Depth 100,F2,loss,6,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5802792108518124,0.5714285040141098,-0.008850706837702615
+fever,bm25,Reranked Depth 100,F2,loss,7,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F2,loss,8,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F2,loss,9,1606,Personality is affected by the development of social relationships.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F2,loss,10,2389,The Times is a newspaper.,0.0,0.0,0.0
+fever,bm25,Reranked Depth 100,F2,win,1,195229,Kevin Bacon appeared in a film Barry Levinson directed.,0.6131471927654584,0.7903864795495061,0.17723928678404777
+fever,bm25,Reranked Depth 100,F2,win,2,97752,"In 1966, George Harrison got married for the first time.",0.3010299956639812,0.3868528072345416,0.08582281157056038
+fever,bm25,Reranked Depth 100,F2,win,3,53076,Cambridgeshire is outside England.,0.6049306994552042,0.6105456988825855,0.005614999427381306
+fever,bm25,Reranked Depth 100,F2,win,4,223487,The Prague Castle is a tourist attraction.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F2,win,5,222737,Vedic Sanskrit is the language of the Vedic texts of Hinduism.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F3,loss,1,160597,Robert Singer (producer) turned down directing Supernatural to direct for One Tree Hill.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F3,loss,2,142854,One True Thing was directed by an American producer.,0.6131471927654584,0.0,-0.6131471927654584
+fever,bm25,Reranked Depth 100,F3,loss,3,87942,There is a video game called Team Fortress 2.,0.4679268424386404,0.3812130139445207,-0.08671382849411974
+fever,bm25,Reranked Depth 100,F3,loss,4,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.5,0.430676558073393,-0.069323441926607
+fever,bm25,Reranked Depth 100,F3,loss,5,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,bm25,Reranked Depth 100,F3,loss,6,111151,Hinduism contains the Yoga philosophy.,0.2640681225725909,0.2371977127692962,-0.026870409803294693
+fever,bm25,Reranked Depth 100,F3,loss,7,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5802792108518124,0.5714285040141098,-0.008850706837702615
+fever,bm25,Reranked Depth 100,F3,loss,8,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F3,loss,9,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F3,loss,10,1606,Personality is affected by the development of social relationships.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F3,win,1,202729,The Chaperone (film) was directed by Steven Spielberg.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F3,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F3,win,3,38745,Pakistan is on the crossroads of Northern and Southern Australia.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F3,win,4,101883,Robert Singer (producer) wrote for a tv show.,0.0,0.6131471927654584,0.6131471927654584
+fever,bm25,Reranked Depth 100,F3,win,5,140923,The Winds of Winter is being written by Stephen King.,0.0,0.5,0.5
+fever,bm25,Reranked Depth 100,F4,loss,1,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1772392867840477,0.0,-0.1772392867840477
+fever,bm25,Reranked Depth 100,F4,loss,2,53076,Cambridgeshire is outside England.,0.6049306994552042,0.4692787260227564,-0.13565197343244778
+fever,bm25,Reranked Depth 100,F4,loss,3,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.5,0.430676558073393,-0.069323441926607
+fever,bm25,Reranked Depth 100,F4,loss,4,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,bm25,Reranked Depth 100,F4,loss,5,111151,Hinduism contains the Yoga philosophy.,0.2640681225725909,0.2371977127692962,-0.026870409803294693
+fever,bm25,Reranked Depth 100,F4,loss,6,97752,"In 1966, George Harrison got married for the first time.",0.3010299956639812,0.2890648263178879,-0.011965169346093318
+fever,bm25,Reranked Depth 100,F4,loss,7,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5802792108518124,0.5714285040141098,-0.008850706837702615
+fever,bm25,Reranked Depth 100,F4,loss,8,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F4,loss,9,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F4,loss,10,1606,Personality is affected by the development of social relationships.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F4,win,1,202729,The Chaperone (film) was directed by Steven Spielberg.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F4,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F4,win,3,38745,Pakistan is on the crossroads of Northern and Southern Australia.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F4,win,4,140923,The Winds of Winter is being written by Stephen King.,0.0,0.5,0.5
+fever,bm25,Reranked Depth 100,F4,win,5,57860,Physics does not include astronomy.,0.0,0.5,0.5
+fever,bm25,Reranked Depth 100,F5,loss,1,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1772392867840477,0.0,-0.1772392867840477
+fever,bm25,Reranked Depth 100,F5,loss,2,53076,Cambridgeshire is outside England.,0.6049306994552042,0.4692787260227564,-0.13565197343244778
+fever,bm25,Reranked Depth 100,F5,loss,3,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.5,0.430676558073393,-0.069323441926607
+fever,bm25,Reranked Depth 100,F5,loss,4,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,bm25,Reranked Depth 100,F5,loss,5,111151,Hinduism contains the Yoga philosophy.,0.2640681225725909,0.2371977127692962,-0.026870409803294693
+fever,bm25,Reranked Depth 100,F5,loss,6,97752,"In 1966, George Harrison got married for the first time.",0.3010299956639812,0.2890648263178879,-0.011965169346093318
+fever,bm25,Reranked Depth 100,F5,loss,7,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5802792108518124,0.5714285040141098,-0.008850706837702615
+fever,bm25,Reranked Depth 100,F5,loss,8,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F5,loss,9,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F5,loss,10,1606,Personality is affected by the development of social relationships.,1.0,1.0,0.0
+fever,bm25,Reranked Depth 100,F5,win,1,202729,The Chaperone (film) was directed by Steven Spielberg.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F5,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F5,win,3,38745,Pakistan is on the crossroads of Northern and Southern Australia.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F5,win,4,140923,The Winds of Winter is being written by Stephen King.,0.0,0.5,0.5
+fever,bm25,Reranked Depth 100,F5,win,5,57860,Physics does not include astronomy.,0.0,0.5,0.5
+fever,bm25,Reranked Depth 100,F6,loss,1,976,Doug Petrie has yet to appear on the web.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F6,loss,2,1606,Personality is affected by the development of social relationships.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F6,loss,3,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F6,loss,4,46582,Shannon Lee was born in 1234.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F6,loss,5,69892,1997 was the year No Way Out was released.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F6,loss,6,160597,Robert Singer (producer) turned down directing Supernatural to direct for One Tree Hill.,1.0,0.0,-1.0
+fever,bm25,Reranked Depth 100,F6,loss,7,142854,One True Thing was directed by an American producer.,0.6131471927654584,0.0,-0.6131471927654584
+fever,bm25,Reranked Depth 100,F6,loss,8,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1772392867840477,0.0,-0.1772392867840477
+fever,bm25,Reranked Depth 100,F6,loss,9,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.5,0.430676558073393,-0.069323441926607
+fever,bm25,Reranked Depth 100,F6,loss,10,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,bm25,Reranked Depth 100,F6,win,1,202729,The Chaperone (film) was directed by Steven Spielberg.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F6,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F6,win,3,38745,Pakistan is on the crossroads of Northern and Southern Australia.,0.0,1.0,1.0
+fever,bm25,Reranked Depth 100,F6,win,4,140923,The Winds of Winter is being written by Stephen King.,0.0,0.6309297535714575,0.6309297535714575
+fever,bm25,Reranked Depth 100,F6,win,5,195943,The Hyksos' least important deity was Baal.,0.3868528072345416,1.0,0.6131471927654584
+fever,qld,Reranked Depth 100,F1,loss,1,1606,Personality is affected by the development of social relationships.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,2,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,3,41199,The Wonder Years was only a documentary.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,4,58206,The Raven (2012 film) is unreleased.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,5,69536,Shape of You was number one on the US Billboard Hot 100 chart.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,6,122343,A Good Day to Die Hard was written entirely by Josh Groban.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,7,136335,Chris Paul is an Olympic gold winner.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,8,151226,The Raven (2012 film) was unreleased in Europe.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,9,191654,Ang Lee doesn't know how to write.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F1,loss,10,45522,Watchmen is a dark satirical and dystopian take on the French Revolution.,0.8503449055347546,0.6131471927654584,-0.23719771276929624
+fever,qld,Reranked Depth 100,F1,win,1,220461,There is a book called the Doctrine and Covenants in the Church of Jesus Christ of Latter-day Saints.,0.0,0.2890648263178879,0.2890648263178879
+fever,qld,Reranked Depth 100,F1,win,2,53076,Cambridgeshire is outside England.,0.4692787260227564,0.6105456988825855,0.1412669728598291
+fever,qld,Reranked Depth 100,F1,win,3,97752,"In 1966, George Harrison got married for the first time.",0.3154648767857287,0.3868528072345416,0.07138793044881286
+fever,qld,Reranked Depth 100,F1,win,4,84737,Ian Gillan is only Japanese.,0.3868528072345416,0.430676558073393,0.04382375083885143
+fever,qld,Reranked Depth 100,F1,win,5,195229,Kevin Bacon appeared in a film Barry Levinson directed.,0.8772153153380493,0.9197207891481876,0.04250547381013825
+fever,qld,Reranked Depth 100,F2,loss,1,41199,The Wonder Years was only a documentary.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F2,loss,2,69536,Shape of You was number one on the US Billboard Hot 100 chart.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F2,loss,3,122343,A Good Day to Die Hard was written entirely by Josh Groban.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F2,loss,4,136335,Chris Paul is an Olympic gold winner.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F2,loss,5,191654,Ang Lee doesn't know how to write.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F2,loss,6,45522,Watchmen is a dark satirical and dystopian take on the French Revolution.,0.8503449055347546,0.6131471927654584,-0.23719771276929624
+fever,qld,Reranked Depth 100,F2,loss,7,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1845756967795681,0.0,-0.1845756967795681
+fever,qld,Reranked Depth 100,F2,loss,8,76562,General Motors' non-automotive products divested in the 1980s through 2000s.,0.5,0.430676558073393,-0.069323441926607
+fever,qld,Reranked Depth 100,F2,loss,9,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,qld,Reranked Depth 100,F2,loss,10,156204,Ron Dennis isn't an owner.,0.8772153153380493,0.8503449055347546,-0.026870409803294693
+fever,qld,Reranked Depth 100,F2,win,1,220461,There is a book called the Doctrine and Covenants in the Church of Jesus Christ of Latter-day Saints.,0.0,0.2890648263178879,0.2890648263178879
+fever,qld,Reranked Depth 100,F2,win,2,45310,The Africa Cup of Nations had its schedule changed in 2013 to avoid conflict with the World Cup.,0.5,0.6309297535714575,0.13092975357145753
+fever,qld,Reranked Depth 100,F2,win,3,84737,Ian Gillan is only Japanese.,0.3868528072345416,0.430676558073393,0.04382375083885143
+fever,qld,Reranked Depth 100,F2,win,4,97752,"In 1966, George Harrison got married for the first time.",0.3154648767857287,0.3562071871080222,0.040742310322293473
+fever,qld,Reranked Depth 100,F2,win,5,223487,The Prague Castle is a tourist attraction.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F3,loss,1,1606,Personality is affected by the development of social relationships.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,2,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,3,46582,Shannon Lee was born in 1234.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,4,66240,Proponents of globalism tend to advocate for changes in international policy.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,5,69892,1997 was the year No Way Out was released.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,6,160597,Robert Singer (producer) turned down directing Supernatural to direct for One Tree Hill.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,7,198066,Story of My Life was recorded by an English Irish band.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F3,loss,8,142854,One True Thing was directed by an American producer.,0.6131471927654584,0.0,-0.6131471927654584
+fever,qld,Reranked Depth 100,F3,loss,9,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1845756967795681,0.0,-0.1845756967795681
+fever,qld,Reranked Depth 100,F3,loss,10,168622,The Thin Red Line (1998 film) features a performance by an American actor born in the 1960s.,0.4852285551163225,0.3391602052736161,-0.1460683498427064
+fever,qld,Reranked Depth 100,F3,win,1,202729,The Chaperone (film) was directed by Steven Spielberg.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F3,win,2,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F3,win,3,192034,American Library Association is the smallest of its kind.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F3,win,4,140923,The Winds of Winter is being written by Stephen King.,0.0,0.6309297535714575,0.6309297535714575
+fever,qld,Reranked Depth 100,F3,win,5,182051,The Fly was first released in 1999.,0.0,0.5,0.5
+fever,qld,Reranked Depth 100,F4,loss,1,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1845756967795681,0.0,-0.1845756967795681
+fever,qld,Reranked Depth 100,F4,loss,2,87942,There is a video game called Team Fortress 2.,0.4679268424386404,0.3812130139445207,-0.08671382849411974
+fever,qld,Reranked Depth 100,F4,loss,3,76562,General Motors' non-automotive products divested in the 1980s through 2000s.,0.5,0.430676558073393,-0.069323441926607
+fever,qld,Reranked Depth 100,F4,loss,4,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,qld,Reranked Depth 100,F4,loss,5,156204,Ron Dennis isn't an owner.,0.8772153153380493,0.8503449055347546,-0.026870409803294693
+fever,qld,Reranked Depth 100,F4,loss,6,69136,The Invisible Man was a movie of the science fiction and horror genres.,0.8315546295836225,0.8175295903539445,-0.014025039229678016
+fever,qld,Reranked Depth 100,F4,loss,7,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5912352048230277,0.5802792108518124,-0.010955993971215272
+fever,qld,Reranked Depth 100,F4,loss,8,111151,Hinduism contains the Yoga philosophy.,0.448643819352159,0.4413074093566386,-0.007336409995520432
+fever,qld,Reranked Depth 100,F4,loss,9,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F4,loss,10,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F4,win,1,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F4,win,2,57635,Alex Jones is a baboon at the Central Park Zoo.,0.0,0.6309297535714575,0.6309297535714575
+fever,qld,Reranked Depth 100,F4,win,3,140923,The Winds of Winter is being written by Stephen King.,0.0,0.5,0.5
+fever,qld,Reranked Depth 100,F4,win,4,187574,Dan Brown is illiterate.,0.0,0.4982037096004408,0.4982037096004408
+fever,qld,Reranked Depth 100,F4,win,5,53076,Cambridgeshire is outside England.,0.4692787260227564,0.6105456988825855,0.1412669728598291
+fever,qld,Reranked Depth 100,F5,loss,1,88914,The United States dollar is used in territory owned by the United Kingdom.,0.1845756967795681,0.0,-0.1845756967795681
+fever,qld,Reranked Depth 100,F5,loss,2,12469,Argentina is not also subdivided into one autonomous city.,0.430676558073393,0.3868528072345416,-0.04382375083885143
+fever,qld,Reranked Depth 100,F5,loss,3,69136,The Invisible Man was a movie of the science fiction and horror genres.,0.8315546295836225,0.8175295903539445,-0.014025039229678016
+fever,qld,Reranked Depth 100,F5,loss,4,220449,"The Church of Jesus Christ of Latter-day Saints has laws on chastity, health, and fasting.",0.5912352048230277,0.5802792108518124,-0.010955993971215272
+fever,qld,Reranked Depth 100,F5,loss,5,83,Honeymoon is the third major-label record by Lana Del Rey.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F5,loss,6,976,Doug Petrie has yet to appear on the web.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F5,loss,7,1606,Personality is affected by the development of social relationships.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F5,loss,8,2389,The Times is a newspaper.,0.2748763329142908,0.2748763329142908,0.0
+fever,qld,Reranked Depth 100,F5,loss,9,3967,Yvonne Strahovski's real last name is Strzechowski.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F5,loss,10,5080,The Times began printing before or during 1785.,1.0,1.0,0.0
+fever,qld,Reranked Depth 100,F5,win,1,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F5,win,2,57635,Alex Jones is a baboon at the Central Park Zoo.,0.0,0.6309297535714575,0.6309297535714575
+fever,qld,Reranked Depth 100,F5,win,3,140923,The Winds of Winter is being written by Stephen King.,0.0,0.5,0.5
+fever,qld,Reranked Depth 100,F5,win,4,187574,Dan Brown is illiterate.,0.0,0.3973220069685352,0.3973220069685352
+fever,qld,Reranked Depth 100,F5,win,5,45522,Watchmen is a dark satirical and dystopian take on the French Revolution.,0.8503449055347546,0.8772153153380493,0.026870409803294693
+fever,qld,Reranked Depth 100,F6,loss,1,976,Doug Petrie has yet to appear on the web.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,2,1606,Personality is affected by the development of social relationships.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,3,37675,Southern Hospitality came out at #86 on the Billboard Hot 100.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,4,46582,Shannon Lee was born in 1234.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,5,66240,Proponents of globalism tend to advocate for changes in international policy.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,6,69892,1997 was the year No Way Out was released.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,7,110534,Shannon Lee is French.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,8,125496,Gray Matters stars Tom Cruise.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,9,129462,See You on the Other Side was certified mildew in the US in January 2006.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,loss,10,151226,The Raven (2012 film) was unreleased in Europe.,1.0,0.0,-1.0
+fever,qld,Reranked Depth 100,F6,win,1,192792,A staging area is only an unused piece of land.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F6,win,2,192034,American Library Association is the smallest of its kind.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F6,win,3,57635,Alex Jones is a baboon at the Central Park Zoo.,0.0,1.0,1.0
+fever,qld,Reranked Depth 100,F6,win,4,140923,The Winds of Winter is being written by Stephen King.,0.0,0.6309297535714575,0.6309297535714575
+fever,qld,Reranked Depth 100,F6,win,5,195943,The Hyksos' least important deity was Baal.,0.3868528072345416,1.0,0.6131471927654584
