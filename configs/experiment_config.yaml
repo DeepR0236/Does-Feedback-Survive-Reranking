@@ -16,6 +16,10 @@ datasets:
     index: beir-v1.0.0-trec-covid.flat
     topics: beir-v1.0.0-trec-covid-test
     prompt: covid
+  nq:
+    index: beir-v1.0.0-nq.flat
+    topics: beir-v1.0.0-nq-test
+    prompt: general
 fiqa_sample_size: 200
 retrievers: [bm25, qld]
 bm25:

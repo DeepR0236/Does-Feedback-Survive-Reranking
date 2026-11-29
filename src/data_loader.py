@@ -73,6 +73,19 @@ def load_queries(dataset: str, cfg: Dict[str, Any]) -> Dict[str, str]:
     Returns:
         Mapping of query ID string to query text string, sorted by query ID.
     """
+    local_queries_file = Path(cfg["paths"]["data"]) / dataset / "queries.jsonl"
+    if local_queries_file.exists():
+        import json
+        queries: Dict[str, str] = {}
+        with open(local_queries_file, "r", encoding="utf-8") as f:
+            for line in f:
+                if line.strip():
+                    item = json.loads(line)
+                    queries[str(item["_id"])] = str(item["text"]).strip()
+        queries = dict(sorted(queries.items(), key=lambda kv: kv[0]))
+        logger.info("Loaded %d queries from local file for dataset '%s'", len(queries), dataset)
+        return queries
+
     from pyserini.search import get_qrels, get_topics
 
     ds_cfg = cfg["datasets"][dataset]
@@ -111,6 +124,21 @@ def load_qrels(dataset: str, cfg: Dict[str, Any]) -> Dict[str, Dict[str, int]]:
     Returns:
         Nested dict mapping qid -> docid -> relevance grade (as integer).
     """
+    local_qrels_file = Path(cfg["paths"]["data"]) / dataset / "qrels.txt"
+    if local_qrels_file.exists():
+        qrels: Dict[str, Dict[str, int]] = {}
+        with open(local_qrels_file, "r", encoding="utf-8") as f:
+            for line in f:
+                parts = line.strip().split()
+                if len(parts) >= 4:
+                    qid, _, docid, rel = parts[0], parts[1], parts[2], parts[3]
+                    if qid not in qrels:
+                        qrels[qid] = {}
+                    qrels[qid][docid] = int(rel)
+        qrels = dict(sorted(qrels.items(), key=lambda kv: kv[0]))
+        logger.info("Loaded qrels for %d queries from local file for dataset '%s'", len(qrels), dataset)
+        return qrels
+
     from pyserini.search import get_qrels
 
     ds_cfg = cfg["datasets"][dataset]

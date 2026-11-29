@@ -1,0 +1,25 @@
+dataset,retriever,stage,feedback,wins_vs_F0,losses_vs_F0,ties_vs_F0,win_loss_ratio
+nq,bm25,First-Stage,F1,39,41,120,0.9512195121951219
+nq,bm25,First-Stage,F2,38,29,133,1.3103448275862069
+nq,bm25,First-Stage,F3,80,32,88,2.5
+nq,bm25,First-Stage,F4,72,21,107,3.4285714285714284
+nq,bm25,First-Stage,F5,60,17,123,3.5294117647058822
+nq,bm25,First-Stage,F6,79,35,86,2.257142857142857
+nq,qld,First-Stage,F1,32,49,119,0.6530612244897959
+nq,qld,First-Stage,F2,26,32,142,0.8125
+nq,qld,First-Stage,F3,64,36,100,1.7777777777777777
+nq,qld,First-Stage,F4,72,28,100,2.5714285714285716
+nq,qld,First-Stage,F5,61,17,122,3.588235294117647
+nq,qld,First-Stage,F6,67,38,95,1.763157894736842
+nq,bm25,Reranked Depth 100,F1,15,13,172,1.1538461538461537
+nq,bm25,Reranked Depth 100,F2,11,10,179,1.1
+nq,bm25,Reranked Depth 100,F3,30,14,156,2.142857142857143
+nq,bm25,Reranked Depth 100,F4,28,7,165,4.0
+nq,bm25,Reranked Depth 100,F5,22,5,173,4.4
+nq,bm25,Reranked Depth 100,F6,39,16,145,2.4375
+nq,qld,Reranked Depth 100,F1,15,13,172,1.1538461538461537
+nq,qld,Reranked Depth 100,F2,13,13,174,1.0
+nq,qld,Reranked Depth 100,F3,31,12,157,2.5833333333333335
+nq,qld,Reranked Depth 100,F4,25,10,165,2.5
+nq,qld,Reranked Depth 100,F5,18,7,175,2.5714285714285716
+nq,qld,Reranked Depth 100,F6,38,12,150,3.1666666666666665

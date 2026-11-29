@@ -1,0 +1,361 @@
+dataset,retriever,stage,feedback,type,rank,qid,query_claim,F0_nDCG10,feedback_nDCG10,delta
+nq,bm25,First-Stage,F1,loss,1,test362,where does the water from the california aqueduct come from,1.0,0.3333333333333333,-0.6666666666666667
+nq,bm25,First-Stage,F1,loss,2,test3089,where does the sound come from when you crack your knuckles,1.0,0.3868528072345416,-0.6131471927654584
+nq,bm25,First-Stage,F1,loss,3,test3216,who wrote here come the irish of notre dame,1.0,0.3868528072345416,-0.6131471927654584
+nq,bm25,First-Stage,F1,loss,4,test678,when was the last time an nba backboard broken,1.0,0.3868528072345416,-0.6131471927654584
+nq,bm25,First-Stage,F1,loss,5,test1856,who sang the song a white sports coat and a pink carnation,1.0,0.430676558073393,-0.569323441926607
+nq,bm25,First-Stage,F1,loss,6,test2265,does newman's own really give all profits to charity,1.0,0.5,-0.5
+nq,bm25,First-Stage,F1,loss,7,test3368,when does the 2017 college football season end,1.0,0.5,-0.5
+nq,bm25,First-Stage,F1,loss,8,test1967,how many times the mass of earth is the mass of the sun,0.3868528072345416,0.0,-0.3868528072345416
+nq,bm25,First-Stage,F1,loss,9,test1507,what is the use of adobe flash cs3 professional,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F1,loss,10,test1593,which site of an enzyme is called allosteric site,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F1,win,1,test109,what is the origin of the name marilyn,0.3562071871080222,1.0,0.6437928128919779
+nq,bm25,First-Stage,F1,win,2,test58,who plays general hux in the last jedi,0.5,1.0,0.5
+nq,bm25,First-Stage,F1,win,3,test1781,where did the name kaiser permanente come from,0.5249810332008933,1.0,0.4750189667991067
+nq,bm25,First-Stage,F1,win,4,test2949,what is the normal range for plasma glucose concentration,0.0,0.3868528072345416,0.3868528072345416
+nq,bm25,First-Stage,F1,win,5,test1458,who is signed to death row records 2017,0.0,0.3868528072345416,0.3868528072345416
+nq,bm25,First-Stage,F2,loss,1,test3368,when does the 2017 college football season end,1.0,0.5,-0.5
+nq,bm25,First-Stage,F2,loss,2,test1593,which site of an enzyme is called allosteric site,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,3,test190,where can you find blue bell ice cream,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,4,test2265,does newman's own really give all profits to charity,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,5,test2554,what is the population of fayetteville north carolina,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,6,test3216,who wrote here come the irish of notre dame,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,7,test362,where does the water from the california aqueduct come from,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,8,test530,four basic rules regarding the practice of sovereignty,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,9,test678,when was the last time an nba backboard broken,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F2,loss,10,test386,inigo montoya. you killed my father. prepare to die,0.3010299956639812,0.0,-0.3010299956639812
+nq,bm25,First-Stage,F2,win,1,test1781,where did the name kaiser permanente come from,0.5249810332008933,0.9197207891481876,0.39473975594729427
+nq,bm25,First-Stage,F2,win,2,test428,i will die to defend your right to say it,0.6309297535714575,1.0,0.36907024642854247
+nq,bm25,First-Stage,F2,win,3,test317,who wrote the music phantom of the opera,0.6309297535714575,1.0,0.36907024642854247
+nq,bm25,First-Stage,F2,win,4,test1791,what is nginx and what is it used for,0.6309297535714575,1.0,0.36907024642854247
+nq,bm25,First-Stage,F2,win,5,test1588,what album is sacrifice by elton john on,0.6309297535714575,1.0,0.36907024642854247
+nq,bm25,First-Stage,F3,loss,1,test1855,bible verse about honor thy mother and father,1.0,0.0,-1.0
+nq,bm25,First-Stage,F3,loss,2,test3368,when does the 2017 college football season end,1.0,0.3333333333333333,-0.6666666666666667
+nq,bm25,First-Stage,F3,loss,3,test1507,what is the use of adobe flash cs3 professional,1.0,0.3562071871080222,-0.6437928128919779
+nq,bm25,First-Stage,F3,loss,4,test725,is the mid atlantic ridge a transform fault,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,First-Stage,F3,loss,5,test362,where does the water from the california aqueduct come from,1.0,0.3868528072345416,-0.6131471927654584
+nq,bm25,First-Stage,F3,loss,6,test530,four basic rules regarding the practice of sovereignty,1.0,0.3868528072345416,-0.6131471927654584
+nq,bm25,First-Stage,F3,loss,7,test2064,when did david akers kick the 63 yard field goal,1.0,0.430676558073393,-0.569323441926607
+nq,bm25,First-Stage,F3,loss,8,test1900,which abbott and costello movie has who on first,0.5,0.0,-0.5
+nq,bm25,First-Stage,F3,loss,9,test2860,when did the 12 tribes of israel form,0.5,0.0,-0.5
+nq,bm25,First-Stage,F3,loss,10,test876,who is nebula on guardians of the galaxy,0.430676558073393,0.0,-0.430676558073393
+nq,bm25,First-Stage,F3,win,1,test752,what do you call initials that stand for something,0.0,1.0,1.0
+nq,bm25,First-Stage,F3,win,2,test70,when does isle of dogs come out in us,0.0,1.0,1.0
+nq,bm25,First-Stage,F3,win,3,test66,when is chinese new year and what year is it,0.0,1.0,1.0
+nq,bm25,First-Stage,F3,win,4,test267,who won the battle of the first battle of bull run,0.0,1.0,1.0
+nq,bm25,First-Stage,F3,win,5,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,First-Stage,F4,loss,1,test1855,bible verse about honor thy mother and father,1.0,0.2890648263178879,-0.7109351736821121
+nq,bm25,First-Stage,F4,loss,2,test362,where does the water from the california aqueduct come from,1.0,0.430676558073393,-0.569323441926607
+nq,bm25,First-Stage,F4,loss,3,test2860,when did the 12 tribes of israel form,0.5,0.0,-0.5
+nq,bm25,First-Stage,F4,loss,4,test3368,when does the 2017 college football season end,1.0,0.5,-0.5
+nq,bm25,First-Stage,F4,loss,5,test1593,which site of an enzyme is called allosteric site,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F4,loss,6,test2064,when did david akers kick the 63 yard field goal,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F4,loss,7,test2691,why is muharram the first month of the islamic calendar,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F4,loss,8,test2307,why is there a ball in guinness beer,0.6309297535714575,0.3562071871080222,-0.27472256646343535
+nq,bm25,First-Stage,F4,loss,9,test40,when was theme from a summer place released,0.6131471927654584,0.3868528072345416,-0.2262943855309168
+nq,bm25,First-Stage,F4,loss,10,test3353,what is the location at the end of minority report,0.2043823975884861,0.0,-0.2043823975884861
+nq,bm25,First-Stage,F4,win,1,test66,when is chinese new year and what year is it,0.0,1.0,1.0
+nq,bm25,First-Stage,F4,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,First-Stage,F4,win,3,test2078,who invented the first computer game in 1962 and what was the name of the game,0.0,1.0,1.0
+nq,bm25,First-Stage,F4,win,4,test1580,who sang go tell it on the mountain,0.0,1.0,1.0
+nq,bm25,First-Stage,F4,win,5,test1375,when does the call of the wild take place,0.0,1.0,1.0
+nq,bm25,First-Stage,F5,loss,1,test1855,bible verse about honor thy mother and father,1.0,0.3868528072345416,-0.6131471927654584
+nq,bm25,First-Stage,F5,loss,2,test2860,when did the 12 tribes of israel form,0.5,0.0,-0.5
+nq,bm25,First-Stage,F5,loss,3,test362,where does the water from the california aqueduct come from,1.0,0.5,-0.5
+nq,bm25,First-Stage,F5,loss,4,test1593,which site of an enzyme is called allosteric site,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F5,loss,5,test2064,when did david akers kick the 63 yard field goal,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F5,loss,6,test3368,when does the 2017 college football season end,1.0,0.6309297535714575,-0.36907024642854247
+nq,bm25,First-Stage,F5,loss,7,test3353,what is the location at the end of minority report,0.2043823975884861,0.0,-0.2043823975884861
+nq,bm25,First-Stage,F5,loss,8,test621,who wrote the theme song for the winter olympics,0.1772392867840477,0.0,-0.1772392867840477
+nq,bm25,First-Stage,F5,loss,9,test1288,what is the speed of the nascar pace car,0.6309297535714575,0.5,-0.13092975357145753
+nq,bm25,First-Stage,F5,loss,10,test1342,when does jim puts andy's phone in the ceiling,0.6309297535714575,0.5,-0.13092975357145753
+nq,bm25,First-Stage,F5,win,1,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,First-Stage,F5,win,2,test1580,who sang go tell it on the mountain,0.0,1.0,1.0
+nq,bm25,First-Stage,F5,win,3,test1375,when does the call of the wild take place,0.0,1.0,1.0
+nq,bm25,First-Stage,F5,win,4,test69,how many students attend university of texas at austin,0.3562071871080222,1.0,0.6437928128919779
+nq,bm25,First-Stage,F5,win,5,test489,where did the battle of lexington and concord occur,0.3562071871080222,1.0,0.6437928128919779
+nq,bm25,First-Stage,F6,loss,1,test1855,bible verse about honor thy mother and father,1.0,0.0,-1.0
+nq,bm25,First-Stage,F6,loss,2,test362,where does the water from the california aqueduct come from,1.0,0.3010299956639812,-0.6989700043360187
+nq,bm25,First-Stage,F6,loss,3,test1507,what is the use of adobe flash cs3 professional,1.0,0.3333333333333333,-0.6666666666666667
+nq,bm25,First-Stage,F6,loss,4,test3368,when does the 2017 college football season end,1.0,0.3333333333333333,-0.6666666666666667
+nq,bm25,First-Stage,F6,loss,5,test530,four basic rules regarding the practice of sovereignty,1.0,0.3562071871080222,-0.6437928128919779
+nq,bm25,First-Stage,F6,loss,6,test1342,when does jim puts andy's phone in the ceiling,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,First-Stage,F6,loss,7,test2307,why is there a ball in guinness beer,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,First-Stage,F6,loss,8,test725,is the mid atlantic ridge a transform fault,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,First-Stage,F6,loss,9,test2064,when did david akers kick the 63 yard field goal,1.0,0.430676558073393,-0.569323441926607
+nq,bm25,First-Stage,F6,loss,10,test2691,why is muharram the first month of the islamic calendar,1.0,0.430676558073393,-0.569323441926607
+nq,bm25,First-Stage,F6,win,1,test752,what do you call initials that stand for something,0.0,1.0,1.0
+nq,bm25,First-Stage,F6,win,2,test66,when is chinese new year and what year is it,0.0,1.0,1.0
+nq,bm25,First-Stage,F6,win,3,test3032,how to sue for defamation of character in uk,0.0,1.0,1.0
+nq,bm25,First-Stage,F6,win,4,test267,who won the battle of the first battle of bull run,0.0,1.0,1.0
+nq,bm25,First-Stage,F6,win,5,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,First-Stage,F1,loss,1,test2967,when did ibuprofen become available over the counter,1.0,0.3333333333333333,-0.6666666666666667
+nq,qld,First-Stage,F1,loss,2,test1706,who sings why does it hurt when i pee,1.0,0.3868528072345416,-0.6131471927654584
+nq,qld,First-Stage,F1,loss,3,test3355,meaning of the song we built this city,1.0,0.3868528072345416,-0.6131471927654584
+nq,qld,First-Stage,F1,loss,4,test181,• when is a spearman correlation meant to be used instead of a pearson correlation,1.0,0.5,-0.5
+nq,qld,First-Stage,F1,loss,5,test2691,why is muharram the first month of the islamic calendar,1.0,0.5,-0.5
+nq,qld,First-Stage,F1,loss,6,test1967,how many times the mass of earth is the mass of the sun,0.430676558073393,0.0,-0.430676558073393
+nq,qld,First-Stage,F1,loss,7,test2553,the left or fast lane is called the number 1 lane,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F1,loss,8,test3368,when does the 2017 college football season end,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F1,loss,9,test1507,what is the use of adobe flash cs3 professional,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F1,loss,10,test479,what engine is in a holden v8 supercar,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F1,win,1,test2376,when does clark meet the flash in smallville,0.3333333333333333,1.0,0.6666666666666667
+nq,qld,First-Stage,F1,win,2,test1791,what is nginx and what is it used for,0.430676558073393,1.0,0.569323441926607
+nq,qld,First-Stage,F1,win,3,test317,who wrote the music phantom of the opera,0.5,1.0,0.5
+nq,qld,First-Stage,F1,win,4,test1342,when does jim puts andy's phone in the ceiling,0.5,1.0,0.5
+nq,qld,First-Stage,F1,win,5,test1095,what's the dwarf's name in game of thrones,0.0,0.5,0.5
+nq,qld,First-Stage,F2,loss,1,test1524,where does the story the great gatsby take place,0.411833840435435,0.0,-0.411833840435435
+nq,qld,First-Stage,F2,loss,2,test3368,when does the 2017 college football season end,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F2,loss,3,test1588,what album is sacrifice by elton john on,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F2,loss,4,test2691,why is muharram the first month of the islamic calendar,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F2,loss,5,test2967,when did ibuprofen become available over the counter,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F2,loss,6,test3355,meaning of the song we built this city,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F2,loss,7,test2860,when did the 12 tribes of israel form,0.3562071871080222,0.0,-0.3562071871080222
+nq,qld,First-Stage,F2,loss,8,test3216,who wrote here come the irish of notre dame,0.3333333333333333,0.0,-0.3333333333333333
+nq,qld,First-Stage,F2,loss,9,test876,who is nebula on guardians of the galaxy,0.3333333333333333,0.0,-0.3333333333333333
+nq,qld,First-Stage,F2,loss,10,test287,when do river and the doctor get married,0.3010299956639812,0.0,-0.3010299956639812
+nq,qld,First-Stage,F2,win,1,test1791,what is nginx and what is it used for,0.430676558073393,1.0,0.569323441926607
+nq,qld,First-Stage,F2,win,2,test706,mainland greece is a body of land with water on three sides called,0.0,0.3889580943680543,0.3889580943680543
+nq,qld,First-Stage,F2,win,3,test3243,who played zoe hart on hart of dixie,0.0,0.3868528072345416,0.3868528072345416
+nq,qld,First-Stage,F2,win,4,test3278,why was the plague that struck athens so devastating,0.0,0.3333333333333333,0.3333333333333333
+nq,qld,First-Stage,F2,win,5,test1095,what's the dwarf's name in game of thrones,0.0,0.3154648767857287,0.3154648767857287
+nq,qld,First-Stage,F3,loss,1,test2691,why is muharram the first month of the islamic calendar,1.0,0.3868528072345416,-0.6131471927654584
+nq,qld,First-Stage,F3,loss,2,test3355,meaning of the song we built this city,1.0,0.3868528072345416,-0.6131471927654584
+nq,qld,First-Stage,F3,loss,3,test530,four basic rules regarding the practice of sovereignty,1.0,0.3868528072345416,-0.6131471927654584
+nq,qld,First-Stage,F3,loss,4,test1588,what album is sacrifice by elton john on,1.0,0.5,-0.5
+nq,qld,First-Stage,F3,loss,5,test1706,who sings why does it hurt when i pee,1.0,0.5,-0.5
+nq,qld,First-Stage,F3,loss,6,test725,is the mid atlantic ridge a transform fault,0.5,0.0,-0.5
+nq,qld,First-Stage,F3,loss,7,test2307,why is there a ball in guinness beer,0.430676558073393,0.0,-0.430676558073393
+nq,qld,First-Stage,F3,loss,8,test1855,bible verse about honor thy mother and father,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F3,loss,9,test3368,when does the 2017 college football season end,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F3,loss,10,test40,when was theme from a summer place released,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F3,win,1,test752,what do you call initials that stand for something,0.0,1.0,1.0
+nq,qld,First-Stage,F3,win,2,test66,when is chinese new year and what year is it,0.0,1.0,1.0
+nq,qld,First-Stage,F3,win,3,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,First-Stage,F3,win,4,test1375,when does the call of the wild take place,0.0,1.0,1.0
+nq,qld,First-Stage,F3,win,5,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,qld,First-Stage,F4,loss,1,test2691,why is muharram the first month of the islamic calendar,1.0,0.430676558073393,-0.569323441926607
+nq,qld,First-Stage,F4,loss,2,test1855,bible verse about honor thy mother and father,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F4,loss,3,test3368,when does the 2017 college football season end,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F4,loss,4,test1706,who sings why does it hurt when i pee,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F4,loss,5,test2331,what is foreign account tax compliance act (fatca),1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F4,loss,6,test3355,meaning of the song we built this city,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F4,loss,7,test1900,which abbott and costello movie has who on first,0.3562071871080222,0.0,-0.3562071871080222
+nq,qld,First-Stage,F4,loss,8,test2860,when did the 12 tribes of israel form,0.3562071871080222,0.0,-0.3562071871080222
+nq,qld,First-Stage,F4,loss,9,test876,who is nebula on guardians of the galaxy,0.3333333333333333,0.0,-0.3333333333333333
+nq,qld,First-Stage,F4,loss,10,test1009,who plays heather in beauty and the beast,0.3154648767857287,0.0,-0.3154648767857287
+nq,qld,First-Stage,F4,win,1,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,First-Stage,F4,win,2,test1375,when does the call of the wild take place,0.0,1.0,1.0
+nq,qld,First-Stage,F4,win,3,test2978,state the process that divides one nucleus into two genetically identical nuclei,0.3010299956639812,1.0,0.6989700043360187
+nq,qld,First-Stage,F4,win,4,test1203,where did the river thames start and end,0.3562071871080222,1.0,0.6437928128919779
+nq,qld,First-Stage,F4,win,5,test752,what do you call initials that stand for something,0.0,0.6309297535714575,0.6309297535714575
+nq,qld,First-Stage,F5,loss,1,test3368,when does the 2017 college football season end,0.3868528072345416,0.0,-0.3868528072345416
+nq,qld,First-Stage,F5,loss,2,test1706,who sings why does it hurt when i pee,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F5,loss,3,test2691,why is muharram the first month of the islamic calendar,1.0,0.6309297535714575,-0.36907024642854247
+nq,qld,First-Stage,F5,loss,4,test2860,when did the 12 tribes of israel form,0.3562071871080222,0.0,-0.3562071871080222
+nq,qld,First-Stage,F5,loss,5,test876,who is nebula on guardians of the galaxy,0.3333333333333333,0.0,-0.3333333333333333
+nq,qld,First-Stage,F5,loss,6,test40,when was theme from a summer place released,0.3868528072345416,0.2640681225725909,-0.1227846846619507
+nq,qld,First-Stage,F5,loss,7,test549,who did kenny rogers sing mary did you know with,0.5,0.3868528072345416,-0.11314719276545843
+nq,qld,First-Stage,F5,loss,8,test1855,bible verse about honor thy mother and father,0.3868528072345416,0.3010299956639812,-0.08582281157056038
+nq,qld,First-Stage,F5,loss,9,test2307,why is there a ball in guinness beer,0.430676558073393,0.3562071871080222,-0.07446937096537082
+nq,qld,First-Stage,F5,loss,10,test1900,which abbott and costello movie has who on first,0.3562071871080222,0.2890648263178879,-0.0671423607901343
+nq,qld,First-Stage,F5,win,1,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,First-Stage,F5,win,2,test1375,when does the call of the wild take place,0.0,1.0,1.0
+nq,qld,First-Stage,F5,win,3,test2978,state the process that divides one nucleus into two genetically identical nuclei,0.3010299956639812,1.0,0.6989700043360187
+nq,qld,First-Stage,F5,win,4,test489,where did the battle of lexington and concord occur,0.3868528072345416,1.0,0.6131471927654584
+nq,qld,First-Stage,F5,win,5,test2251,what is the purpose of the muscles that line the esophagus,0.3868528072345416,1.0,0.6131471927654584
+nq,qld,First-Stage,F6,loss,1,test1706,who sings why does it hurt when i pee,1.0,0.0,-1.0
+nq,qld,First-Stage,F6,loss,2,test530,four basic rules regarding the practice of sovereignty,1.0,0.0,-1.0
+nq,qld,First-Stage,F6,loss,3,test3355,meaning of the song we built this city,1.0,0.3010299956639812,-0.6989700043360187
+nq,qld,First-Stage,F6,loss,4,test2691,why is muharram the first month of the islamic calendar,1.0,0.3333333333333333,-0.6666666666666667
+nq,qld,First-Stage,F6,loss,5,test1588,what album is sacrifice by elton john on,1.0,0.3562071871080222,-0.6437928128919779
+nq,qld,First-Stage,F6,loss,6,test1507,what is the use of adobe flash cs3 professional,1.0,0.430676558073393,-0.569323441926607
+nq,qld,First-Stage,F6,loss,7,test1342,when does jim puts andy's phone in the ceiling,0.5,0.0,-0.5
+nq,qld,First-Stage,F6,loss,8,test1856,who sang the song a white sports coat and a pink carnation,1.0,0.5,-0.5
+nq,qld,First-Stage,F6,loss,9,test725,is the mid atlantic ridge a transform fault,0.5,0.0,-0.5
+nq,qld,First-Stage,F6,loss,10,test2307,why is there a ball in guinness beer,0.430676558073393,0.0,-0.430676558073393
+nq,qld,First-Stage,F6,win,1,test752,what do you call initials that stand for something,0.0,1.0,1.0
+nq,qld,First-Stage,F6,win,2,test2653,when did men's curling start in the olympics,0.0,1.0,1.0
+nq,qld,First-Stage,F6,win,3,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,First-Stage,F6,win,4,test1375,when does the call of the wild take place,0.0,1.0,1.0
+nq,qld,First-Stage,F6,win,5,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F1,loss,1,test1974,who proved that cells come from other cells,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F1,loss,2,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F1,loss,3,test410,who is darrell brother in the walking dead,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F1,loss,4,test3310,when does new model year start for cars,0.6131471927654584,0.0,-0.6131471927654584
+nq,bm25,Reranked Depth 100,F1,loss,5,test465,who will win 2018 election in sri lanka,0.5,0.0,-0.5
+nq,bm25,Reranked Depth 100,F1,loss,6,test160,where was the original planet of the apes filmed at,0.3868528072345416,0.0,-0.3868528072345416
+nq,bm25,Reranked Depth 100,F1,loss,7,test137,fast and furious 7 red car abu dhabi,0.3010299956639812,0.0,-0.3010299956639812
+nq,bm25,Reranked Depth 100,F1,loss,8,test287,when do river and the doctor get married,0.430676558073393,0.3333333333333333,-0.09734322474005969
+nq,bm25,Reranked Depth 100,F1,loss,9,test3037,when did the flash first appear on arrow,0.5051284895111403,0.4648536698336167,-0.04027481967752361
+nq,bm25,Reranked Depth 100,F1,loss,10,test3353,what is the location at the end of minority report,0.8315546295836225,0.8065735963827293,-0.024981033200893177
+nq,bm25,Reranked Depth 100,F1,win,1,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F1,win,2,test1231,who sang the song one of these nights,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F1,win,3,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F1,win,4,test544,where is fight or flight in the brain,0.0,0.430676558073393,0.430676558073393
+nq,bm25,Reranked Depth 100,F1,win,5,test3032,how to sue for defamation of character in uk,0.0,0.430676558073393,0.430676558073393
+nq,bm25,Reranked Depth 100,F2,loss,1,test1974,who proved that cells come from other cells,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F2,loss,2,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F2,loss,3,test160,where was the original planet of the apes filmed at,0.3868528072345416,0.0,-0.3868528072345416
+nq,bm25,Reranked Depth 100,F2,loss,4,test137,fast and furious 7 red car abu dhabi,0.3010299956639812,0.0,-0.3010299956639812
+nq,bm25,Reranked Depth 100,F2,loss,5,test287,when do river and the doctor get married,0.430676558073393,0.3333333333333333,-0.09734322474005969
+nq,bm25,Reranked Depth 100,F2,loss,6,test2544,when did the nfl start playing in london,0.2021073465005475,0.1815417925373526,-0.020565553963194927
+nq,bm25,Reranked Depth 100,F2,loss,7,test3174,who is the announcer for price is right,0.3154648767857287,0.3010299956639812,-0.014434881121747511
+nq,bm25,Reranked Depth 100,F2,loss,8,test3353,what is the location at the end of minority report,0.8315546295836225,0.8175295903539445,-0.014025039229678016
+nq,bm25,Reranked Depth 100,F2,loss,9,test2843,who established the idea that microorganisms play a role in disease,0.1480409554829326,0.1356519734324477,-0.012388982050484915
+nq,bm25,Reranked Depth 100,F2,loss,10,test3037,when did the flash first appear on arrow,0.5051284895111403,0.4967432029864875,-0.008385286524652813
+nq,bm25,Reranked Depth 100,F2,win,1,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F2,win,2,test1231,who sang the song one of these nights,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F2,win,3,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F2,win,4,test3032,how to sue for defamation of character in uk,0.0,0.5,0.5
+nq,bm25,Reranked Depth 100,F2,win,5,test544,where is fight or flight in the brain,0.0,0.430676558073393,0.430676558073393
+nq,bm25,Reranked Depth 100,F3,loss,1,test1981,who dies in the lost city of z,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F3,loss,2,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F3,loss,3,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F3,loss,4,test410,who is darrell brother in the walking dead,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F3,loss,5,test3353,what is the location at the end of minority report,0.8315546295836225,0.1934264036172708,-0.6381282259663517
+nq,bm25,Reranked Depth 100,F3,loss,6,test1855,bible verse about honor thy mother and father,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,Reranked Depth 100,F3,loss,7,test995,what was guantanamo bay before it was a prison,0.5,0.0,-0.5
+nq,bm25,Reranked Depth 100,F3,loss,8,test621,who wrote the theme song for the winter olympics,0.2371977127692962,0.0,-0.2371977127692962
+nq,bm25,Reranked Depth 100,F3,loss,9,test287,when do river and the doctor get married,0.430676558073393,0.3333333333333333,-0.09734322474005969
+nq,bm25,Reranked Depth 100,F3,loss,10,test69,how many students attend university of texas at austin,0.430676558073393,0.3868528072345416,-0.04382375083885143
+nq,bm25,Reranked Depth 100,F3,win,1,test3302,when did the age of new media began,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F3,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F3,win,3,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F3,win,4,test1820,what ethnic group celebrates its contribution to america in october,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F3,win,5,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F4,loss,1,test995,what was guantanamo bay before it was a prison,0.5,0.0,-0.5
+nq,bm25,Reranked Depth 100,F4,loss,2,test2843,who established the idea that microorganisms play a role in disease,0.1480409554829326,0.0,-0.1480409554829326
+nq,bm25,Reranked Depth 100,F4,loss,3,test287,when do river and the doctor get married,0.430676558073393,0.3868528072345416,-0.04382375083885143
+nq,bm25,Reranked Depth 100,F4,loss,4,test69,how many students attend university of texas at austin,0.430676558073393,0.3868528072345416,-0.04382375083885143
+nq,bm25,Reranked Depth 100,F4,loss,5,test3353,what is the location at the end of minority report,0.8315546295836225,0.7903864795495061,-0.041168150034116335
+nq,bm25,Reranked Depth 100,F4,loss,6,test3174,who is the announcer for price is right,0.3154648767857287,0.3010299956639812,-0.014434881121747511
+nq,bm25,Reranked Depth 100,F4,loss,7,test3037,when did the flash first appear on arrow,0.5051284895111403,0.4967432029864875,-0.008385286524652813
+nq,bm25,Reranked Depth 100,F4,loss,8,test1009,who plays heather in beauty and the beast,0.6309297535714575,0.6309297535714575,0.0
+nq,bm25,Reranked Depth 100,F4,loss,9,test104,when does panic at the disco album come out,0.5,0.5,0.0
+nq,bm25,Reranked Depth 100,F4,loss,10,test109,what is the origin of the name marilyn,1.0,1.0,0.0
+nq,bm25,Reranked Depth 100,F4,win,1,test3302,when did the age of new media began,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F4,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F4,win,3,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F4,win,4,test1231,who sang the song one of these nights,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F4,win,5,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F5,loss,1,test2843,who established the idea that microorganisms play a role in disease,0.1480409554829326,0.0,-0.1480409554829326
+nq,bm25,Reranked Depth 100,F5,loss,2,test287,when do river and the doctor get married,0.430676558073393,0.3868528072345416,-0.04382375083885143
+nq,bm25,Reranked Depth 100,F5,loss,3,test3353,what is the location at the end of minority report,0.8315546295836225,0.7977228895450266,-0.0338317400385959
+nq,bm25,Reranked Depth 100,F5,loss,4,test3174,who is the announcer for price is right,0.3154648767857287,0.3010299956639812,-0.014434881121747511
+nq,bm25,Reranked Depth 100,F5,loss,5,test3037,when did the flash first appear on arrow,0.5051284895111403,0.4967432029864875,-0.008385286524652813
+nq,bm25,Reranked Depth 100,F5,loss,6,test1009,who plays heather in beauty and the beast,0.6309297535714575,0.6309297535714575,0.0
+nq,bm25,Reranked Depth 100,F5,loss,7,test104,when does panic at the disco album come out,0.5,0.5,0.0
+nq,bm25,Reranked Depth 100,F5,loss,8,test109,what is the origin of the name marilyn,1.0,1.0,0.0
+nq,bm25,Reranked Depth 100,F5,loss,9,test1095,what's the dwarf's name in game of thrones,0.0,0.0,0.0
+nq,bm25,Reranked Depth 100,F5,loss,10,test1107,compared to the event horizon the photon sphere of a black hole is,1.0,1.0,0.0
+nq,bm25,Reranked Depth 100,F5,win,1,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F5,win,2,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F5,win,3,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F5,win,4,test3302,when did the age of new media began,0.0,0.6309297535714575,0.6309297535714575
+nq,bm25,Reranked Depth 100,F5,win,5,test1354,who sang theme song for license to kill,0.0,0.6309297535714575,0.6309297535714575
+nq,bm25,Reranked Depth 100,F6,loss,1,test1981,who dies in the lost city of z,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F6,loss,2,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F6,loss,3,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F6,loss,4,test3393,who dies at the end of den of thieves,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F6,loss,5,test410,who is darrell brother in the walking dead,1.0,0.0,-1.0
+nq,bm25,Reranked Depth 100,F6,loss,6,test3353,what is the location at the end of minority report,0.8315546295836225,0.0,-0.8315546295836225
+nq,bm25,Reranked Depth 100,F6,loss,7,test1009,who plays heather in beauty and the beast,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,Reranked Depth 100,F6,loss,8,test1855,bible verse about honor thy mother and father,0.6309297535714575,0.0,-0.6309297535714575
+nq,bm25,Reranked Depth 100,F6,loss,9,test995,what was guantanamo bay before it was a prison,0.5,0.0,-0.5
+nq,bm25,Reranked Depth 100,F6,loss,10,test3174,who is the announcer for price is right,0.3154648767857287,0.0,-0.3154648767857287
+nq,bm25,Reranked Depth 100,F6,win,1,test3302,when did the age of new media began,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F6,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F6,win,3,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F6,win,4,test1820,what ethnic group celebrates its contribution to america in october,0.0,1.0,1.0
+nq,bm25,Reranked Depth 100,F6,win,5,test1231,who sang the song one of these nights,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F1,loss,1,test1114,when does star trek discovery air on tv,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F1,loss,2,test1580,who sang go tell it on the mountain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F1,loss,3,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F1,loss,4,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F1,loss,5,test428,i will die to defend your right to say it,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F1,loss,6,test3314,when was the letter j introduced to the alphabet,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F1,loss,7,test2010,who plays eowyn in lord of the rings,0.6131471927654584,0.0,-0.6131471927654584
+nq,qld,Reranked Depth 100,F1,loss,8,test3310,when does new model year start for cars,0.6131471927654584,0.0,-0.6131471927654584
+nq,qld,Reranked Depth 100,F1,loss,9,test465,who will win 2018 election in sri lanka,0.5,0.0,-0.5
+nq,qld,Reranked Depth 100,F1,loss,10,test160,where was the original planet of the apes filmed at,0.6934264036172708,0.3868528072345416,-0.30657359638272924
+nq,qld,Reranked Depth 100,F1,win,1,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F1,win,2,test544,where is fight or flight in the brain,0.0,0.5,0.5
+nq,qld,Reranked Depth 100,F1,win,3,test1241,where does cortisol come from in the body,0.0,0.5,0.5
+nq,qld,Reranked Depth 100,F1,win,4,test3032,how to sue for defamation of character in uk,0.0,0.430676558073393,0.430676558073393
+nq,qld,Reranked Depth 100,F1,win,5,test3050,where did the battle of issus take place,0.6131471927654584,1.0,0.38685280723454163
+nq,qld,Reranked Depth 100,F2,loss,1,test1114,when does star trek discovery air on tv,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F2,loss,2,test1375,when does the call of the wild take place,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F2,loss,3,test1580,who sang go tell it on the mountain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F2,loss,4,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F2,loss,5,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F2,loss,6,test428,i will die to defend your right to say it,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F2,loss,7,test3314,when was the letter j introduced to the alphabet,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F2,loss,8,test2010,who plays eowyn in lord of the rings,0.6131471927654584,0.0,-0.6131471927654584
+nq,qld,Reranked Depth 100,F2,loss,9,test3310,when does new model year start for cars,0.6131471927654584,0.0,-0.6131471927654584
+nq,qld,Reranked Depth 100,F2,loss,10,test465,who will win 2018 election in sri lanka,0.5,0.0,-0.5
+nq,qld,Reranked Depth 100,F2,win,1,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F2,win,2,test247,where is the prtsc key on a laptop,0.0,0.6309297535714575,0.6309297535714575
+nq,qld,Reranked Depth 100,F2,win,3,test3032,how to sue for defamation of character in uk,0.0,0.5,0.5
+nq,qld,Reranked Depth 100,F2,win,4,test544,where is fight or flight in the brain,0.0,0.430676558073393,0.430676558073393
+nq,qld,Reranked Depth 100,F2,win,5,test3050,where did the battle of issus take place,0.6131471927654584,1.0,0.38685280723454163
+nq,qld,Reranked Depth 100,F3,loss,1,test1981,who dies in the lost city of z,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F3,loss,2,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F3,loss,3,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F3,loss,4,test1855,bible verse about honor thy mother and father,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F3,loss,5,test3314,when was the letter j introduced to the alphabet,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F3,loss,6,test995,what was guantanamo bay before it was a prison,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F3,loss,7,test621,who wrote the theme song for the winter olympics,0.2640681225725909,0.0,-0.2640681225725909
+nq,qld,Reranked Depth 100,F3,loss,8,test2010,who plays eowyn in lord of the rings,0.6131471927654584,0.3868528072345416,-0.2262943855309168
+nq,qld,Reranked Depth 100,F3,loss,9,test40,when was theme from a summer place released,0.7977228895450266,0.6131471927654584,-0.1845756967795682
+nq,qld,Reranked Depth 100,F3,loss,10,test160,where was the original planet of the apes filmed at,0.6934264036172708,0.6240505200038379,-0.06937588361343294
+nq,qld,Reranked Depth 100,F3,win,1,test3302,when did the age of new media began,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F3,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F3,win,3,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F3,win,4,test1974,who proved that cells come from other cells,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F3,win,5,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F4,loss,1,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F4,loss,2,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F4,loss,3,test3314,when was the letter j introduced to the alphabet,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F4,loss,4,test995,what was guantanamo bay before it was a prison,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F4,loss,5,test621,who wrote the theme song for the winter olympics,0.2640681225725909,0.0,-0.2640681225725909
+nq,qld,Reranked Depth 100,F4,loss,6,test2010,who plays eowyn in lord of the rings,0.6131471927654584,0.3868528072345416,-0.2262943855309168
+nq,qld,Reranked Depth 100,F4,loss,7,test2320,who was an early advocate for using scientific methods based on inductive reasoning,0.1772392867840477,0.0,-0.1772392867840477
+nq,qld,Reranked Depth 100,F4,loss,8,test479,what engine is in a holden v8 supercar,0.430676558073393,0.3868528072345416,-0.04382375083885143
+nq,qld,Reranked Depth 100,F4,loss,9,test287,when do river and the doctor get married,0.3562071871080222,0.3333333333333333,-0.022873853774688868
+nq,qld,Reranked Depth 100,F4,loss,10,test3037,when did the flash first appear on arrow,0.5051284895111403,0.4967432029864875,-0.008385286524652813
+nq,qld,Reranked Depth 100,F4,win,1,test3302,when did the age of new media began,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F4,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F4,win,3,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F4,win,4,test1974,who proved that cells come from other cells,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F4,win,5,test1318,what are the titles of a board of directors,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F5,loss,1,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F5,loss,2,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F5,loss,3,test3314,when was the letter j introduced to the alphabet,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F5,loss,4,test995,what was guantanamo bay before it was a prison,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F5,loss,5,test2320,who was an early advocate for using scientific methods based on inductive reasoning,0.1772392867840477,0.0,-0.1772392867840477
+nq,qld,Reranked Depth 100,F5,loss,6,test287,when do river and the doctor get married,0.3562071871080222,0.3333333333333333,-0.022873853774688868
+nq,qld,Reranked Depth 100,F5,loss,7,test3037,when did the flash first appear on arrow,0.5051284895111403,0.4967432029864875,-0.008385286524652813
+nq,qld,Reranked Depth 100,F5,loss,8,test1009,who plays heather in beauty and the beast,0.6309297535714575,0.6309297535714575,0.0
+nq,qld,Reranked Depth 100,F5,loss,9,test104,when does panic at the disco album come out,0.5,0.5,0.0
+nq,qld,Reranked Depth 100,F5,loss,10,test109,what is the origin of the name marilyn,1.0,1.0,0.0
+nq,qld,Reranked Depth 100,F5,win,1,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F5,win,2,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F5,win,3,test1318,what are the titles of a board of directors,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F5,win,4,test1166,when was south african youth day first celebrated,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F5,win,5,test645,who scored the most points in a game nba history,0.0,0.6309297535714575,0.6309297535714575
+nq,qld,Reranked Depth 100,F6,loss,1,test1981,who dies in the lost city of z,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F6,loss,2,test2416,who wrote when a man loves a woman,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F6,loss,3,test3222,who sings the song i want to go outside in the rain,1.0,0.0,-1.0
+nq,qld,Reranked Depth 100,F6,loss,4,test1855,bible verse about honor thy mother and father,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F6,loss,5,test995,what was guantanamo bay before it was a prison,0.6309297535714575,0.0,-0.6309297535714575
+nq,qld,Reranked Depth 100,F6,loss,6,test2860,when did the 12 tribes of israel form,0.430676558073393,0.0,-0.430676558073393
+nq,qld,Reranked Depth 100,F6,loss,7,test621,who wrote the theme song for the winter olympics,0.2640681225725909,0.0,-0.2640681225725909
+nq,qld,Reranked Depth 100,F6,loss,8,test2010,who plays eowyn in lord of the rings,0.6131471927654584,0.3868528072345416,-0.2262943855309168
+nq,qld,Reranked Depth 100,F6,loss,9,test40,when was theme from a summer place released,0.7977228895450266,0.6131471927654584,-0.1845756967795682
+nq,qld,Reranked Depth 100,F6,loss,10,test160,where was the original planet of the apes filmed at,0.6934264036172708,0.6240505200038379,-0.06937588361343294
+nq,qld,Reranked Depth 100,F6,win,1,test3302,when did the age of new media began,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F6,win,2,test208,who wrote the song what child is this,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F6,win,3,test1985,legislation regarding data protection and security in uk,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F6,win,4,test1974,who proved that cells come from other cells,0.0,1.0,1.0
+nq,qld,Reranked Depth 100,F6,win,5,test1820,what ethnic group celebrates its contribution to america in october,0.0,1.0,1.0

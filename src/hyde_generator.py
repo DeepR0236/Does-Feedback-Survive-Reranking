@@ -43,6 +43,11 @@ PROMPT_TEMPLATES: Dict[str, str] = {
         "Question: {query}\n"
         "Passage:"
     ),
+    "general": (
+        "Please write a passage to answer the question.\n"
+        "Question: {query}\n"
+        "Passage:"
+    ),
 }
 
 
