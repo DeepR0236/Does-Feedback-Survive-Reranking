@@ -103,7 +103,7 @@ def test_a10_cache_completeness(config_path: str = "configs/experiment_config.ya
     with open(config_path, "r", encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
 
-    datasets = ["scifact", "nfcorpus", "fiqa", "trec-covid"]
+    datasets = list(cfg["datasets"].keys())
     cache_base = Path(cfg["paths"]["expansions"]) / "hyde"
 
     for ds in datasets:

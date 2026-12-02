@@ -80,7 +80,7 @@ Step G: Git Staging, Commit & Push
 ================================================================================
 4. PHASE MILESTONES ROADMAP
 ================================================================================
-[ ] Phase 8.1: BEIR NQ (Natural Questions, 2.7M docs)
+[x] Phase 8.1: BEIR NQ (Natural Questions, 2.7M docs)
     - Sub-step 8.1.1: Download index & data prep
     - Sub-step 8.1.2: F0, F1, F2 sparse retrieval
     - Sub-step 8.1.3: HyDE generation (800 passages)
@@ -89,7 +89,7 @@ Step G: Git Staging, Commit & Push
     - Sub-step 8.1.6: Invariants verification, stats, T1-T5, Figures 1-4
     - Sub-step 8.1.7: Git commit & push NQ
 
-[ ] Phase 8.2: BEIR FEVER (Fact Extraction & Verification, 5.4M docs)
+[x] Phase 8.2: BEIR FEVER (Fact Extraction & Verification, 5.4M docs)
     - Sub-step 8.2.1: Download index & data prep
     - Sub-step 8.2.2: F0, F1, F2 sparse retrieval
     - Sub-step 8.2.3: HyDE generation (800 passages)
@@ -98,7 +98,7 @@ Step G: Git Staging, Commit & Push
     - Sub-step 8.2.6: Invariants verification, stats, T1-T5, Figures 1-4
     - Sub-step 8.2.7: Git commit & push FEVER
 
-[ ] Phase 8.3: MS MARCO Passage v1 (8.8M passages)
+[x] Phase 8.3: MS MARCO Passage v1 (8.8M passages)
     - Sub-step 8.3.1: Download index & data prep
     - Sub-step 8.3.2: F0, F1, F2 sparse retrieval
     - Sub-step 8.3.3: HyDE generation (800 passages)
@@ -107,7 +107,7 @@ Step G: Git Staging, Commit & Push
     - Sub-step 8.3.6: Invariants verification, stats, T1-T5, Figures 1-4
     - Sub-step 8.3.7: Git commit & push MS MARCO
 
-[ ] Phase 8.4: Grand Cross-Dataset Synthesis & Final Deliverables
+[x] Phase 8.4: Grand Cross-Dataset Synthesis & Final Deliverables
     - Sub-step 8.4.1: Compute 7-dataset Macro-Averages and cross-scale tables
     - Sub-step 8.4.2: Generate cross-scale synthesis plots
     - Sub-step 8.4.3: Update FINAL_REPORT.md and PRESENTATION_PROMPT_FOR_CLAUDE.md
