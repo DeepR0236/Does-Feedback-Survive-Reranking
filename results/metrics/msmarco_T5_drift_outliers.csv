@@ -1,0 +1,361 @@
+dataset,retriever,stage,feedback,type,rank,qid,query_claim,F0_nDCG10,feedback_nDCG10,delta
+msmarco,bm25,First-Stage,F1,loss,1,1012866,what was elvis presley's wife's name,1.0,0.3010299956639812,-0.6989700043360187
+msmarco,bm25,First-Stage,F1,loss,2,558448,what are examples of isokinetic movement,1.0,0.3154648767857287,-0.6845351232142713
+msmarco,bm25,First-Stage,F1,loss,3,1004199,where was tupac shot on his body,1.0,0.3154648767857287,-0.6845351232142713
+msmarco,bm25,First-Stage,F1,loss,4,1096964,how many medical schools in south korea,1.0,0.3562071871080222,-0.6437928128919779
+msmarco,bm25,First-Stage,F1,loss,5,70709,can lease renewal date be changed by landlord,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F1,loss,6,1002716,when was putnam county established,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F1,loss,7,1016676,what town in kansas is home to boot hill,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F1,loss,8,1083721,what does hair tint do,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F1,loss,9,1053716,what is ibm chat,1.0,0.5,-0.5
+msmarco,bm25,First-Stage,F1,loss,10,206806,how a cars manufacturer date,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,First-Stage,F1,win,1,1047010,what is ring around the rosie,0.5,1.0,0.5
+msmarco,bm25,First-Stage,F1,win,2,61623,can Climbing Roses grow as bush roses?,0.5,1.0,0.5
+msmarco,bm25,First-Stage,F1,win,3,1092236,netgear help desk number,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F1,win,4,1083865,what does executive privilege mean,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F1,win,5,1042099,what is the current ratio for restaurants industry,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F2,loss,1,558448,what are examples of isokinetic movement,1.0,0.3154648767857287,-0.6845351232142713
+msmarco,bm25,First-Stage,F2,loss,2,1004199,where was tupac shot on his body,1.0,0.3562071871080222,-0.6437928128919779
+msmarco,bm25,First-Stage,F2,loss,3,70709,can lease renewal date be changed by landlord,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F2,loss,4,1096964,how many medical schools in south korea,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F2,loss,5,1012866,what was elvis presley's wife's name,1.0,0.5,-0.5
+msmarco,bm25,First-Stage,F2,loss,6,1083161,what does qhs stand for,1.0,0.5,-0.5
+msmarco,bm25,First-Stage,F2,loss,7,206806,how a cars manufacturer date,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,First-Stage,F2,loss,8,853699,what is the weather in salem ohio,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,bm25,First-Stage,F2,loss,9,83506,cast of rock dog,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,First-Stage,F2,loss,10,1022735,what percentage of people in the world speak english,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,First-Stage,F2,win,1,1047010,what is ring around the rosie,0.5,1.0,0.5
+msmarco,bm25,First-Stage,F2,win,2,61623,can Climbing Roses grow as bush roses?,0.5,1.0,0.5
+msmarco,bm25,First-Stage,F2,win,3,1092236,netgear help desk number,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F2,win,4,1083865,what does executive privilege mean,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F2,win,5,998735,where is jones beach,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F3,loss,1,70709,can lease renewal date be changed by landlord,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F3,loss,2,414276,is it okay to defrag a raid 5,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F3,loss,3,1004199,where was tupac shot on his body,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F3,loss,4,1012866,what was elvis presley's wife's name,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F3,loss,5,1093487,laws synonyms,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F3,loss,6,38946,average money market interest rates,1.0,0.3010299956639812,-0.6989700043360187
+msmarco,bm25,First-Stage,F3,loss,7,1101467,difference between statutory and regulatory requirements,1.0,0.3010299956639812,-0.6989700043360187
+msmarco,bm25,First-Stage,F3,loss,8,853699,what is the weather in salem ohio,1.0,0.3562071871080222,-0.6437928128919779
+msmarco,bm25,First-Stage,F3,loss,9,994012,which memory is also called primary memory,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,First-Stage,F3,loss,10,1042099,what is the current ratio for restaurants industry,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,First-Stage,F3,win,1,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,First-Stage,F3,win,2,477648,population of glendale az,0.0,1.0,1.0
+msmarco,bm25,First-Stage,F3,win,3,983299,where is george michael buried,0.3333333333333333,1.0,0.6666666666666667
+msmarco,bm25,First-Stage,F3,win,4,984178,where is hartwell ga,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,First-Stage,F3,win,5,1058415,who wrote jude the obscure,0.3868528072345416,1.0,0.6131471927654584
+msmarco,bm25,First-Stage,F4,loss,1,1093487,laws synonyms,1.0,0.3154648767857287,-0.6845351232142713
+msmarco,bm25,First-Stage,F4,loss,2,1004199,where was tupac shot on his body,1.0,0.3562071871080222,-0.6437928128919779
+msmarco,bm25,First-Stage,F4,loss,3,70709,can lease renewal date be changed by landlord,1.0,0.3868528072345416,-0.6131471927654584
+msmarco,bm25,First-Stage,F4,loss,4,1002716,when was putnam county established,1.0,0.3868528072345416,-0.6131471927654584
+msmarco,bm25,First-Stage,F4,loss,5,853699,what is the weather in salem ohio,1.0,0.5,-0.5
+msmarco,bm25,First-Stage,F4,loss,6,192502,function of spleen in human,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,First-Stage,F4,loss,7,206806,how a cars manufacturer date,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,First-Stage,F4,loss,8,740624,what is docket management,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,First-Stage,F4,loss,9,1012866,what was elvis presley's wife's name,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,bm25,First-Stage,F4,loss,10,474419,phimosis medical definition,0.3562071871080222,0.0,-0.3562071871080222
+msmarco,bm25,First-Stage,F4,win,1,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,First-Stage,F4,win,2,983299,where is george michael buried,0.3333333333333333,1.0,0.6666666666666667
+msmarco,bm25,First-Stage,F4,win,3,681264,what is a digital perm,0.5,1.0,0.5
+msmarco,bm25,First-Stage,F4,win,4,1000951,where on the map is macedonia located number,0.0,0.430676558073393,0.430676558073393
+msmarco,bm25,First-Stage,F4,win,5,984178,where is hartwell ga,0.0,0.430676558073393,0.430676558073393
+msmarco,bm25,First-Stage,F5,loss,1,1002716,when was putnam county established,1.0,0.430676558073393,-0.569323441926607
+msmarco,bm25,First-Stage,F5,loss,2,70709,can lease renewal date be changed by landlord,1.0,0.5,-0.5
+msmarco,bm25,First-Stage,F5,loss,3,400631,is a physician assistant a bachelors program,0.3333333333333333,0.0,-0.3333333333333333
+msmarco,bm25,First-Stage,F5,loss,4,83506,cast of rock dog,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,First-Stage,F5,loss,5,1022735,what percentage of people in the world speak english,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,First-Stage,F5,loss,6,1024305,what nationality is dr. nowzaradan,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,First-Stage,F5,loss,7,1094215,is blighted ovum the same as molar pregnancy,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,First-Stage,F5,loss,8,534305,usaa home insurance phone number,0.3868528072345416,0.3154648767857287,-0.07138793044881286
+msmarco,bm25,First-Stage,F5,loss,9,1033927,what is the purpose of a conceptual model for advanced practice nursing,0.5,0.430676558073393,-0.069323441926607
+msmarco,bm25,First-Stage,F5,loss,10,528760,types of metal plating,0.2371977127692962,0.1772392867840477,-0.059958425985248476
+msmarco,bm25,First-Stage,F5,win,1,454018,minecraft how to make a powered rail,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,First-Stage,F5,win,2,1057656,what is county mean,0.0,0.430676558073393,0.430676558073393
+msmarco,bm25,First-Stage,F5,win,3,1092236,netgear help desk number,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F5,win,4,1042099,what is the current ratio for restaurants industry,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F5,win,5,998735,where is jones beach,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,First-Stage,F6,loss,1,38946,average money market interest rates,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,2,70709,can lease renewal date be changed by landlord,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,3,414276,is it okay to defrag a raid 5,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,4,853699,what is the weather in salem ohio,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,5,1004199,where was tupac shot on his body,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,6,1012866,what was elvis presley's wife's name,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,7,1093487,laws synonyms,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,8,1101467,difference between statutory and regulatory requirements,1.0,0.0,-1.0
+msmarco,bm25,First-Stage,F6,loss,9,1101568,diamond production in namibia,1.0,0.3010299956639812,-0.6989700043360187
+msmarco,bm25,First-Stage,F6,loss,10,1083161,what does qhs stand for,1.0,0.3154648767857287,-0.6845351232142713
+msmarco,bm25,First-Stage,F6,win,1,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,First-Stage,F6,win,2,477648,population of glendale az,0.0,1.0,1.0
+msmarco,bm25,First-Stage,F6,win,3,839878,what is the population of falls in wyoming county pa,0.3333333333333333,1.0,0.6666666666666667
+msmarco,bm25,First-Stage,F6,win,4,984178,where is hartwell ga,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,First-Stage,F6,win,5,1058415,who wrote jude the obscure,0.3868528072345416,1.0,0.6131471927654584
+msmarco,qld,First-Stage,F1,loss,1,998735,where is jones beach,1.0,0.3333333333333333,-0.6666666666666667
+msmarco,qld,First-Stage,F1,loss,2,1083721,what does hair tint do,1.0,0.3868528072345416,-0.6131471927654584
+msmarco,qld,First-Stage,F1,loss,3,1049329,what is nyu ranked,1.0,0.430676558073393,-0.569323441926607
+msmarco,qld,First-Stage,F1,loss,4,1053716,what is ibm chat,1.0,0.5,-0.5
+msmarco,qld,First-Stage,F1,loss,5,1101568,diamond production in namibia,1.0,0.5,-0.5
+msmarco,qld,First-Stage,F1,loss,6,70340,can inheritance monies be taken by the trustee in bankruptcy,0.430676558073393,0.0,-0.430676558073393
+msmarco,qld,First-Stage,F1,loss,7,870861,what kind of sword does Strider Hiryu use,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F1,loss,8,1016676,what town in kansas is home to boot hill,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F1,loss,9,1083161,what does qhs stand for,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F1,loss,10,1089750,britne oldford worth,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F1,win,1,137889,definition of rit,0.3154648767857287,1.0,0.6845351232142713
+msmarco,qld,First-Stage,F1,win,2,898318,what states are reciprocal with massachusetts,0.430676558073393,1.0,0.569323441926607
+msmarco,qld,First-Stage,F1,win,3,957607,when was explorer of the seas refurbished,0.5,1.0,0.5
+msmarco,qld,First-Stage,F1,win,4,1090869,scar meaning in swahili,0.6309297535714575,1.0,0.36907024642854247
+msmarco,qld,First-Stage,F1,win,5,910150,what type of account is valuation allowance,0.0,0.3010299956639812,0.3010299956639812
+msmarco,qld,First-Stage,F2,loss,1,70340,can inheritance monies be taken by the trustee in bankruptcy,0.430676558073393,0.0,-0.430676558073393
+msmarco,qld,First-Stage,F2,loss,2,1083721,what does hair tint do,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F2,loss,3,1089750,britne oldford worth,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F2,loss,4,1042099,what is the current ratio for restaurants industry,0.3562071871080222,0.0,-0.3562071871080222
+msmarco,qld,First-Stage,F2,loss,5,558448,what are examples of isokinetic movement,0.6309297535714575,0.3010299956639812,-0.32989975790747633
+msmarco,qld,First-Stage,F2,loss,6,474419,phimosis medical definition,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,qld,First-Stage,F2,loss,7,1004199,where was tupac shot on his body,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,qld,First-Stage,F2,loss,8,1084383,what does a t with a dot over it mean on a prescription,0.6131471927654584,0.3868528072345416,-0.2262943855309168
+msmarco,qld,First-Stage,F2,loss,9,1101467,difference between statutory and regulatory requirements,0.6309297535714575,0.430676558073393,-0.20025319549806453
+msmarco,qld,First-Stage,F2,loss,10,783687,what is physical therapy on an overuse syndrome?,0.5,0.3010299956639812,-0.1989700043360188
+msmarco,qld,First-Stage,F2,win,1,137889,definition of rit,0.3154648767857287,1.0,0.6845351232142713
+msmarco,qld,First-Stage,F2,win,2,984178,where is hartwell ga,0.0,0.3010299956639812,0.3010299956639812
+msmarco,qld,First-Stage,F2,win,3,878817,what month is the balloon festival in new mexico,0.0,0.2043823975884861,0.2043823975884861
+msmarco,qld,First-Stage,F2,win,4,1047010,what is ring around the rosie,0.5,0.6309297535714575,0.13092975357145753
+msmarco,qld,First-Stage,F2,win,5,957607,when was explorer of the seas refurbished,0.5,0.6309297535714575,0.13092975357145753
+msmarco,qld,First-Stage,F3,loss,1,414276,is it okay to defrag a raid 5,1.0,0.0,-1.0
+msmarco,qld,First-Stage,F3,loss,2,1101568,diamond production in namibia,1.0,0.3562071871080222,-0.6437928128919779
+msmarco,qld,First-Stage,F3,loss,3,70709,can lease renewal date be changed by landlord,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F3,loss,4,1091692,phone number for amtrak information,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F3,loss,5,1101467,difference between statutory and regulatory requirements,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F3,loss,6,783687,what is physical therapy on an overuse syndrome?,0.5,0.0,-0.5
+msmarco,qld,First-Stage,F3,loss,7,1093487,laws synonyms,0.5,0.0,-0.5
+msmarco,qld,First-Stage,F3,loss,8,70340,can inheritance monies be taken by the trustee in bankruptcy,0.430676558073393,0.0,-0.430676558073393
+msmarco,qld,First-Stage,F3,loss,9,753479,what is hand dancing,0.430676558073393,0.0,-0.430676558073393
+msmarco,qld,First-Stage,F3,loss,10,917022,what vitamin is lacking in elderly women,0.430676558073393,0.0,-0.430676558073393
+msmarco,qld,First-Stage,F3,win,1,1066043,why do we push others away,0.0,1.0,1.0
+msmarco,qld,First-Stage,F3,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,qld,First-Stage,F3,win,3,1092238,net worth for rupert grint,0.5,1.0,0.5
+msmarco,qld,First-Stage,F3,win,4,984178,where is hartwell ga,0.0,0.5,0.5
+msmarco,qld,First-Stage,F3,win,5,1091206,putrescine definition,0.0,0.430676558073393,0.430676558073393
+msmarco,qld,First-Stage,F4,loss,1,1101568,diamond production in namibia,1.0,0.430676558073393,-0.569323441926607
+msmarco,qld,First-Stage,F4,loss,2,70340,can inheritance monies be taken by the trustee in bankruptcy,0.430676558073393,0.0,-0.430676558073393
+msmarco,qld,First-Stage,F4,loss,3,534305,usaa home insurance phone number,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,qld,First-Stage,F4,loss,4,740624,what is docket management,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,qld,First-Stage,F4,loss,5,1094215,is blighted ovum the same as molar pregnancy,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,qld,First-Stage,F4,loss,6,1089750,britne oldford worth,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F4,loss,7,1091692,phone number for amtrak information,0.6309297535714575,0.2890648263178879,-0.34186492725356965
+msmarco,qld,First-Stage,F4,loss,8,1101467,difference between statutory and regulatory requirements,0.6309297535714575,0.3010299956639812,-0.32989975790747633
+msmarco,qld,First-Stage,F4,loss,9,192502,function of spleen in human,0.3154648767857287,0.0,-0.3154648767857287
+msmarco,qld,First-Stage,F4,loss,10,474419,phimosis medical definition,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,qld,First-Stage,F4,win,1,1057656,what is county mean,0.0,1.0,1.0
+msmarco,qld,First-Stage,F4,win,2,1092238,net worth for rupert grint,0.5,1.0,0.5
+msmarco,qld,First-Stage,F4,win,3,1091206,putrescine definition,0.0,0.3868528072345416,0.3868528072345416
+msmarco,qld,First-Stage,F4,win,4,984178,where is hartwell ga,0.0,0.3868528072345416,0.3868528072345416
+msmarco,qld,First-Stage,F4,win,5,983299,where is george michael buried,0.6309297535714575,1.0,0.36907024642854247
+msmarco,qld,First-Stage,F5,loss,1,1101568,diamond production in namibia,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,First-Stage,F5,loss,2,192502,function of spleen in human,0.3154648767857287,0.0,-0.3154648767857287
+msmarco,qld,First-Stage,F5,loss,3,474419,phimosis medical definition,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,qld,First-Stage,F5,loss,4,1004199,where was tupac shot on his body,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,qld,First-Stage,F5,loss,5,70709,can lease renewal date be changed by landlord,0.6309297535714575,0.3868528072345416,-0.24407694633691596
+msmarco,qld,First-Stage,F5,loss,6,1101467,difference between statutory and regulatory requirements,0.6309297535714575,0.3868528072345416,-0.24407694633691596
+msmarco,qld,First-Stage,F5,loss,7,1090869,scar meaning in swahili,0.6309297535714575,0.5,-0.13092975357145753
+msmarco,qld,First-Stage,F5,loss,8,70340,can inheritance monies be taken by the trustee in bankruptcy,0.430676558073393,0.3154648767857287,-0.11521168128766429
+msmarco,qld,First-Stage,F5,loss,9,534305,usaa home insurance phone number,0.3868528072345416,0.2890648263178879,-0.0977879809166537
+msmarco,qld,First-Stage,F5,loss,10,740624,what is docket management,0.3868528072345416,0.2890648263178879,-0.0977879809166537
+msmarco,qld,First-Stage,F5,win,1,558448,what are examples of isokinetic movement,0.6309297535714575,1.0,0.36907024642854247
+msmarco,qld,First-Stage,F5,win,2,626318,what do you call the components present in cytoplasm,0.0,0.3562071871080222,0.3562071871080222
+msmarco,qld,First-Stage,F5,win,3,454018,minecraft how to make a powered rail,0.0,0.3562071871080222,0.3562071871080222
+msmarco,qld,First-Stage,F5,win,4,1000951,where on the map is macedonia located number,0.0,0.3333333333333333,0.3333333333333333
+msmarco,qld,First-Stage,F5,win,5,910150,what type of account is valuation allowance,0.0,0.3333333333333333,0.3333333333333333
+msmarco,qld,First-Stage,F6,loss,1,414276,is it okay to defrag a raid 5,1.0,0.0,-1.0
+msmarco,qld,First-Stage,F6,loss,2,1101568,diamond production in namibia,1.0,0.2890648263178879,-0.7109351736821121
+msmarco,qld,First-Stage,F6,loss,3,1083161,what does qhs stand for,1.0,0.3562071871080222,-0.6437928128919779
+msmarco,qld,First-Stage,F6,loss,4,38946,average money market interest rates,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F6,loss,5,70709,can lease renewal date be changed by landlord,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F6,loss,6,1090869,scar meaning in swahili,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F6,loss,7,1091692,phone number for amtrak information,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F6,loss,8,1101467,difference between statutory and regulatory requirements,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,First-Stage,F6,loss,9,783687,what is physical therapy on an overuse syndrome?,0.5,0.0,-0.5
+msmarco,qld,First-Stage,F6,loss,10,853699,what is the weather in salem ohio,0.5,0.0,-0.5
+msmarco,qld,First-Stage,F6,win,1,1096964,how many medical schools in south korea,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,First-Stage,F6,win,2,1066043,why do we push others away,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,First-Stage,F6,win,3,1057656,what is county mean,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,First-Stage,F6,win,4,477648,population of glendale az,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,First-Stage,F6,win,5,1092238,net worth for rupert grint,0.5,1.0,0.5
+msmarco,bm25,Reranked Depth 100,F1,loss,1,454018,minecraft how to make a powered rail,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F1,loss,2,841961,what is the purpose of a grand jury,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F1,loss,3,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F1,loss,4,693636,what is a paragraph example,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F1,loss,5,776465,what is neutrophils definition,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F1,loss,6,372137,how to pay back irs taxes,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,Reranked Depth 100,F1,loss,7,997542,where is the corral club located in reliant stadium,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,Reranked Depth 100,F1,loss,8,1004199,where was tupac shot on his body,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,bm25,Reranked Depth 100,F1,loss,9,62554,can a landlord charge more for a another person,0.3333333333333333,0.0,-0.3333333333333333
+msmarco,bm25,Reranked Depth 100,F1,loss,10,1090086,technology working group definition,0.3333333333333333,0.0,-0.3333333333333333
+msmarco,bm25,Reranked Depth 100,F1,win,1,1095982,how much fat is in broccoli,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F1,win,2,1093487,laws synonyms,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,Reranked Depth 100,F1,win,3,546459,weather in williamsburg virginia,0.0,0.3333333333333333,0.3333333333333333
+msmarco,bm25,Reranked Depth 100,F1,win,4,256052,how long does it take to cook dry beans,0.0,0.3154648767857287,0.3154648767857287
+msmarco,bm25,Reranked Depth 100,F1,win,5,730278,what is chlorine most commonly used for,0.0,0.2890648263178879,0.2890648263178879
+msmarco,bm25,Reranked Depth 100,F2,loss,1,454018,minecraft how to make a powered rail,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F2,loss,2,841961,what is the purpose of a grand jury,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F2,loss,3,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F2,loss,4,693636,what is a paragraph example,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F2,loss,5,997542,where is the corral club located in reliant stadium,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,bm25,Reranked Depth 100,F2,loss,6,29097,at what temperature should cooling fans start,0.3154648767857287,0.0,-0.3154648767857287
+msmarco,bm25,Reranked Depth 100,F2,loss,7,77391,can you file bankruptcy separately if you are getting divorced,0.3154648767857287,0.0,-0.3154648767857287
+msmarco,bm25,Reranked Depth 100,F2,loss,8,1096998,how many kids does jack osbourne have,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,bm25,Reranked Depth 100,F2,loss,9,1090841,scriptural definition of idol,0.6309297535714575,0.5,-0.13092975357145753
+msmarco,bm25,Reranked Depth 100,F2,loss,10,1088685,weather in avon in,0.3868528072345416,0.3154648767857287,-0.07138793044881286
+msmarco,bm25,Reranked Depth 100,F2,win,1,1095982,how much fat is in broccoli,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F2,win,2,776465,what is neutrophils definition,0.6309297535714575,1.0,0.36907024642854247
+msmarco,bm25,Reranked Depth 100,F2,win,3,546459,weather in williamsburg virginia,0.0,0.3333333333333333,0.3333333333333333
+msmarco,bm25,Reranked Depth 100,F2,win,4,256052,how long does it take to cook dry beans,0.0,0.3333333333333333,0.3333333333333333
+msmarco,bm25,Reranked Depth 100,F2,win,5,730278,what is chlorine most commonly used for,0.0,0.2890648263178879,0.2890648263178879
+msmarco,bm25,Reranked Depth 100,F3,loss,1,297672,how many taxes do you pay when you withdraw from your ira,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F3,loss,2,841961,what is the purpose of a grand jury,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F3,loss,3,1090796,blisovi dangerous side effects,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F3,loss,4,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,loss,5,693636,what is a paragraph example,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,loss,6,740624,what is docket management,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,loss,7,776465,what is neutrophils definition,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,loss,8,1093487,laws synonyms,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,loss,9,192502,function of spleen in human,0.430676558073393,0.0,-0.430676558073393
+msmarco,bm25,Reranked Depth 100,F3,loss,10,183046,excel what is a pivot table,0.4144369995533439,0.0,-0.4144369995533439
+msmarco,bm25,Reranked Depth 100,F3,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F3,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F3,win,3,1096044,how much does open heart surgery cost,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,win,4,701663,what is a straddle,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F3,win,5,716641,what is an open access university,0.0,0.5,0.5
+msmarco,bm25,Reranked Depth 100,F4,loss,1,297672,how many taxes do you pay when you withdraw from your ira,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F4,loss,2,841961,what is the purpose of a grand jury,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F4,loss,3,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F4,loss,4,693636,what is a paragraph example,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F4,loss,5,1004199,where was tupac shot on his body,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,bm25,Reranked Depth 100,F4,loss,6,62554,can a landlord charge more for a another person,0.3333333333333333,0.0,-0.3333333333333333
+msmarco,bm25,Reranked Depth 100,F4,loss,7,29097,at what temperature should cooling fans start,0.3154648767857287,0.0,-0.3154648767857287
+msmarco,bm25,Reranked Depth 100,F4,loss,8,1090869,scar meaning in swahili,0.3010299956639812,0.0,-0.3010299956639812
+msmarco,bm25,Reranked Depth 100,F4,loss,9,1096998,how many kids does jack osbourne have,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,bm25,Reranked Depth 100,F4,loss,10,183046,excel what is a pivot table,0.4144369995533439,0.1845756967795681,-0.2298613027737758
+msmarco,bm25,Reranked Depth 100,F4,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F4,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F4,win,3,251172,how long does chicken tortilla soup last in fridge,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F4,win,4,1096044,how much does open heart surgery cost,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F4,win,5,701663,what is a straddle,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F5,loss,1,297672,how many taxes do you pay when you withdraw from your ira,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F5,loss,2,841961,what is the purpose of a grand jury,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F5,loss,3,693636,what is a paragraph example,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F5,loss,4,1004199,where was tupac shot on his body,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,bm25,Reranked Depth 100,F5,loss,5,29097,at what temperature should cooling fans start,0.3154648767857287,0.0,-0.3154648767857287
+msmarco,bm25,Reranked Depth 100,F5,loss,6,1096998,how many kids does jack osbourne have,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,bm25,Reranked Depth 100,F5,loss,7,183046,excel what is a pivot table,0.4144369995533439,0.2184074368181641,-0.1960295627351798
+msmarco,bm25,Reranked Depth 100,F5,loss,8,1090841,scriptural definition of idol,0.6309297535714575,0.5,-0.13092975357145753
+msmarco,bm25,Reranked Depth 100,F5,loss,9,626318,what do you call the components present in cytoplasm,0.3333333333333333,0.2890648263178879,-0.044268507015445435
+msmarco,bm25,Reranked Depth 100,F5,loss,10,1054438,what is grievances,0.430676558073393,0.3868528072345416,-0.04382375083885143
+msmarco,bm25,Reranked Depth 100,F5,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F5,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F5,win,3,1096044,how much does open heart surgery cost,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F5,win,4,701663,what is a straddle,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F5,win,5,477648,population of glendale az,0.0,0.6309297535714575,0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F6,loss,1,297672,how many taxes do you pay when you withdraw from your ira,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,2,400631,is a physician assistant a bachelors program,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,3,841961,what is the purpose of a grand jury,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,4,882002,what normal blood pressure by age,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,5,1022735,what percentage of people in the world speak english,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,6,1090796,blisovi dangerous side effects,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,7,1095704,average salary of a team lead etrade,1.0,0.0,-1.0
+msmarco,bm25,Reranked Depth 100,F6,loss,8,83506,cast of rock dog,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F6,loss,9,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F6,loss,10,693636,what is a paragraph example,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,bm25,Reranked Depth 100,F6,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F6,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,bm25,Reranked Depth 100,F6,win,3,477648,population of glendale az,0.0,0.5,0.5
+msmarco,bm25,Reranked Depth 100,F6,win,4,220761,how do water waves form,0.0,0.5,0.5
+msmarco,bm25,Reranked Depth 100,F6,win,5,76283,can you catch a sinus infection,0.0,0.5,0.5
+msmarco,qld,Reranked Depth 100,F1,loss,1,251172,how long does chicken tortilla soup last in fridge,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F1,loss,2,454018,minecraft how to make a powered rail,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F1,loss,3,535627,vanguard wellesley income,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F1,loss,4,776465,what is neutrophils definition,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F1,loss,5,1022735,what percentage of people in the world speak english,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F1,loss,6,1096964,how many medical schools in south korea,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F1,loss,7,83506,cast of rock dog,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F1,loss,8,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F1,loss,9,1004199,where was tupac shot on his body,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F1,loss,10,997542,where is the corral club located in reliant stadium,0.3868528072345416,0.0,-0.3868528072345416
+msmarco,qld,Reranked Depth 100,F1,win,1,38946,average money market interest rates,0.6309297535714575,1.0,0.36907024642854247
+msmarco,qld,Reranked Depth 100,F1,win,2,546459,weather in williamsburg virginia,0.0,0.3333333333333333,0.3333333333333333
+msmarco,qld,Reranked Depth 100,F1,win,3,1000951,where on the map is macedonia located number,0.0,0.3010299956639812,0.3010299956639812
+msmarco,qld,Reranked Depth 100,F1,win,4,528760,types of metal plating,0.3065735963827292,0.5249810332008933,0.2184074368181641
+msmarco,qld,Reranked Depth 100,F1,win,5,1016790,which pair of chromosomes would result in the birth of a male,0.3154648767857287,0.430676558073393,0.11521168128766429
+msmarco,qld,Reranked Depth 100,F2,loss,1,251172,how long does chicken tortilla soup last in fridge,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F2,loss,2,454018,minecraft how to make a powered rail,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F2,loss,3,776465,what is neutrophils definition,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F2,loss,4,1022735,what percentage of people in the world speak english,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F2,loss,5,1096964,how many medical schools in south korea,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F2,loss,6,83506,cast of rock dog,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F2,loss,7,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F2,loss,8,1093487,laws synonyms,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,Reranked Depth 100,F2,loss,9,534305,usaa home insurance phone number,0.2890648263178879,0.0,-0.2890648263178879
+msmarco,qld,Reranked Depth 100,F2,loss,10,1084308,cause of computer overheating,0.6309297535714575,0.5,-0.13092975357145753
+msmarco,qld,Reranked Depth 100,F2,win,1,1095798,how much is sprint restocking fee,0.3868528072345416,0.5,0.11314719276545843
+msmarco,qld,Reranked Depth 100,F2,win,2,1016790,which pair of chromosomes would result in the birth of a male,0.3154648767857287,0.3868528072345416,0.07138793044881286
+msmarco,qld,Reranked Depth 100,F2,win,3,626318,what do you call the components present in cytoplasm,0.3154648767857287,0.3333333333333333,0.017868456547604605
+msmarco,qld,Reranked Depth 100,F2,win,4,77391,can you file bankruptcy separately if you are getting divorced,0.3154648767857287,0.3333333333333333,0.017868456547604605
+msmarco,qld,Reranked Depth 100,F2,win,5,1090869,scar meaning in swahili,0.3010299956639812,0.3154648767857287,0.014434881121747511
+msmarco,qld,Reranked Depth 100,F3,loss,1,251172,how long does chicken tortilla soup last in fridge,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F3,loss,2,776465,what is neutrophils definition,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F3,loss,3,882002,what normal blood pressure by age,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F3,loss,4,1022735,what percentage of people in the world speak english,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F3,loss,5,1093487,laws synonyms,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F3,loss,6,1095982,how much fat is in broccoli,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F3,loss,7,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F3,loss,8,740624,what is docket management,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F3,loss,9,1004199,where was tupac shot on his body,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F3,loss,10,1049894,who sang i feel wonderful tonight,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F3,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F3,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F3,win,3,701663,what is a straddle,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,Reranked Depth 100,F3,win,4,477648,population of glendale az,0.0,0.5,0.5
+msmarco,qld,Reranked Depth 100,F3,win,5,1090841,scriptural definition of idol,0.0,0.430676558073393,0.430676558073393
+msmarco,qld,Reranked Depth 100,F4,loss,1,776465,what is neutrophils definition,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F4,loss,2,1022735,what percentage of people in the world speak english,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F4,loss,3,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F4,loss,4,1049894,who sang i feel wonderful tonight,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F4,loss,5,1084383,what does a t with a dot over it mean on a prescription,1.0,0.6131471927654584,-0.38685280723454163
+msmarco,qld,Reranked Depth 100,F4,loss,6,1093487,laws synonyms,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,Reranked Depth 100,F4,loss,7,528760,types of metal plating,0.3065735963827292,0.0,-0.3065735963827292
+msmarco,qld,Reranked Depth 100,F4,loss,8,183046,excel what is a pivot table,0.4144369995533439,0.2043823975884861,-0.2100546019648578
+msmarco,qld,Reranked Depth 100,F4,loss,9,1084308,cause of computer overheating,0.6309297535714575,0.5,-0.13092975357145753
+msmarco,qld,Reranked Depth 100,F4,loss,10,1054438,what is grievances,0.430676558073393,0.3868528072345416,-0.04382375083885143
+msmarco,qld,Reranked Depth 100,F4,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F4,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F4,win,3,701663,what is a straddle,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,Reranked Depth 100,F4,win,4,477648,population of glendale az,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,Reranked Depth 100,F4,win,5,1090841,scriptural definition of idol,0.0,0.430676558073393,0.430676558073393
+msmarco,qld,Reranked Depth 100,F5,loss,1,776465,what is neutrophils definition,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F5,loss,2,1093487,laws synonyms,1.0,0.6309297535714575,-0.36907024642854247
+msmarco,qld,Reranked Depth 100,F5,loss,3,1084308,cause of computer overheating,0.6309297535714575,0.5,-0.13092975357145753
+msmarco,qld,Reranked Depth 100,F5,loss,4,1054438,what is grievances,0.430676558073393,0.3868528072345416,-0.04382375083885143
+msmarco,qld,Reranked Depth 100,F5,loss,5,528760,types of metal plating,0.3065735963827292,0.2640681225725909,-0.042505473810138306
+msmarco,qld,Reranked Depth 100,F5,loss,6,183046,excel what is a pivot table,0.4144369995533439,0.3956467236022118,-0.018790275951132085
+msmarco,qld,Reranked Depth 100,F5,loss,7,878817,what month is the balloon festival in new mexico,0.2371977127692962,0.2184074368181641,-0.018790275951132085
+msmarco,qld,Reranked Depth 100,F5,loss,8,1091692,phone number for amtrak information,0.3154648767857287,0.3010299956639812,-0.014434881121747511
+msmarco,qld,Reranked Depth 100,F5,loss,9,29097,at what temperature should cooling fans start,0.0,0.0,0.0
+msmarco,qld,Reranked Depth 100,F5,loss,10,58074,caffeine effects on exercise,0.0,0.0,0.0
+msmarco,qld,Reranked Depth 100,F5,win,1,1057656,what is county mean,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F5,win,2,1090841,scriptural definition of idol,0.0,0.5,0.5
+msmarco,qld,Reranked Depth 100,F5,win,3,1049894,who sang i feel wonderful tonight,0.6309297535714575,1.0,0.36907024642854247
+msmarco,qld,Reranked Depth 100,F5,win,4,38946,average money market interest rates,0.6309297535714575,1.0,0.36907024642854247
+msmarco,qld,Reranked Depth 100,F5,win,5,256052,how long does it take to cook dry beans,0.0,0.3562071871080222,0.3562071871080222
+msmarco,qld,Reranked Depth 100,F6,loss,1,70340,can inheritance monies be taken by the trustee in bankruptcy,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,2,251172,how long does chicken tortilla soup last in fridge,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,3,400631,is a physician assistant a bachelors program,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,4,776465,what is neutrophils definition,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,5,882002,what normal blood pressure by age,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,6,1022735,what percentage of people in the world speak english,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,7,1093487,laws synonyms,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,8,1095982,how much fat is in broccoli,1.0,0.0,-1.0
+msmarco,qld,Reranked Depth 100,F6,loss,9,206806,how a cars manufacturer date,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F6,loss,10,405867,is cerebral palsy a birth injury,0.6309297535714575,0.0,-0.6309297535714575
+msmarco,qld,Reranked Depth 100,F6,win,1,1090924,sagging meaning,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F6,win,2,1057656,what is county mean,0.0,1.0,1.0
+msmarco,qld,Reranked Depth 100,F6,win,3,76283,can you catch a sinus infection,0.0,0.6309297535714575,0.6309297535714575
+msmarco,qld,Reranked Depth 100,F6,win,4,477648,population of glendale az,0.0,0.5,0.5
+msmarco,qld,Reranked Depth 100,F6,win,5,1090841,scriptural definition of idol,0.0,0.430676558073393,0.430676558073393

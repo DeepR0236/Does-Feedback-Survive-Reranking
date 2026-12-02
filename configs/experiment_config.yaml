@@ -24,6 +24,10 @@ datasets:
     index: beir-v1.0.0-fever.flat
     topics: beir-v1.0.0-fever-test
     prompt: fever
+  msmarco:
+    index: msmarco-v1-passage-full
+    topics: msmarco-passage-dev-subset
+    prompt: general
 fiqa_sample_size: 200
 retrievers: [bm25, qld]
 bm25:

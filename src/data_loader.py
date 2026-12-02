@@ -222,7 +222,12 @@ def get_doc_text(searcher: LuceneSearcher, docid: str) -> str:
         text = raw_json.get("text", "").strip()
         if title and text:
             return f"{title} {text}"
-        return title or text
+        if title or text:
+            return title or text
+        contents = raw_json.get("contents", "").strip()
+        if contents:
+            return contents
+        return doc.contents() or ""
     except Exception as exc:
         logger.warning("Failed to parse raw JSON for docid %s: %s", docid, exc)
         return doc.contents() or ""
