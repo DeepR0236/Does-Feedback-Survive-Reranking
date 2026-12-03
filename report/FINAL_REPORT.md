@@ -325,6 +325,9 @@ Below are the primary retrieval and reranking metrics across all seven datasets,
 | | | $F_5$ HyDE+RM3 | 0.6112 | 0.4475 | 0.5612 | +0.1136 | 0.3270 | 0.4180 |
 | | | $F_6$ Naive Concat | 0.6002 | 0.4162 | 0.5520 | +0.1358 | 0.3001 | 0.4076 |
 
+![Method Spread Compression Across All 7 Datasets](../results/plots/grand_7dataset_Figure_1_ndcg10_compression.png)
+*Figure 1: First-stage vs. Depth-100 reranked $\text{nDCG@10}$ and method spread compression across all 7 datasets (3.6K to 8.84M documents) and the 7-dataset macro average.*
+
 ---
 
 ## 7. Statistical Significance Analysis
@@ -370,7 +373,7 @@ One of the most consequential findings of this project is the **Candidate Depth 
 | **SciFact** | $F_0$ Baseline | **0.7180** | 0.7042 | 0.6870 | **k = 20** | 0.0 s | 20 / 50 / 100 |
 | | $F_3$ HyDE Centroid | **0.7231** | 0.7098 | 0.6942 | **k = 20** | 7.1 s | 20 / 50 / 100 |
 | | $F_5$ HyDE+RM3 | **0.7262** | 0.7073 | 0.6879 | **k = 20** | 7.1 s | 20 / 50 / 100 |
-| **NFCorpus**| $F_0$ Baseline | **0.3686** | 0.3582 | 0.3514 | **k = 20** | **k = 20** | 0.0 s | 20 / 50 / 100 |
+| **NFCorpus**| $F_0$ Baseline | **0.3686** | 0.3582 | 0.3514 | **k = 20** | 0.0 s | 20 / 50 / 100 |
 | | $F_2$ RM3 | **0.3734** | 0.3658 | 0.3594 | **k = 20** | 0.0 s | 20 / 50 / 100 |
 | | $F_3$ HyDE Centroid | **0.3705** | 0.3652 | 0.3591 | **k = 20** | 7.4 s | 20 / 50 / 100 |
 | **FiQA** | $F_0$ Baseline | 0.3698 | 0.3842 | **0.3890** | **k = 100** | 0.0 s | 20 / 50 / 100 |
@@ -387,6 +390,9 @@ One of the most consequential findings of this project is the **Candidate Depth 
 #### Theoretical Explanation of the Depth Paradox:
 * **Compact / High-Precision Corpora (SciFact, NFCorpus) and Claim Verification with Strong Feedback (FEVER $F_4$):** When initial feedback already isolates relevant evidence inside rank 20, expanding to depth 100 introduces *lexical distractors*—passages sharing surface terms that trigger **neural false positives** in the cross-encoder.
 * **Large / Diffuse Web & Wikipedia Corpora (FiQA, TREC-COVID, NQ, MS MARCO):** In multi-million-document collections, relevant passages lack direct query keywords and reside between ranks 20 and 100. Deep candidate pools ($k=100$) are essential on both NQ (`0.5040` $\to$ `0.5683`) and MS MARCO (`0.3638` $\to$ `0.4121`).
+
+![Impact of Reranking Candidate Depth Across All 7 Domains](../results/plots/grand_7dataset_Figure_2_depth_curves.png)
+*Figure 2: Candidate pool depth curves ($\text{No Rerank} \to k=20 \to k=50 \to k=100$) comparing $F_0, F_3, F_4, F_5$ across all 7 datasets.*
 
 ### 8.2 Recall-to-nDCG Transfer & The Oracle Ceiling (Table T2)
 Table T2 measures how efficiently first-stage recall improvements ($\Delta\text{Recall@100}$) translate into post-reranking precision ($\Delta\text{nDCG@10}$), benchmarked against an **Oracle Reranker** that perfectly sorts candidates using true ground-truth qrels.
@@ -410,6 +416,9 @@ Table T2 measures how efficiently first-stage recall improvements ($\Delta\text{
 | **MS MARCO (8.84M)**| BM25 | $F_0$ Baseline | 0.6450 | 0.0000 | 0.4045 | 0.0000 | 0.6461 | 62.61% |
 | | | $F_4$ HyDE+Rocchio | 0.6900 | **+0.0450** | **0.4121** | **+0.0076** | **0.6911** | 59.63% |
 
+![Recall Transfer Across All 7 Datasets](../results/plots/grand_7dataset_Figure_3_recall_transfer_scatter.png)
+*Figure 3: First-stage candidate $\text{Recall@100}$ vs. Depth-100 reranked $\text{nDCG@10}$ across all 7 datasets and 7 feedback conditions.*
+
 ### 8.3 Corpus Scaling Laws (3.6K to 8.84M Documents)
 Extending the evaluation across four orders of corpus magnitude uncovers a striking scaling relationship (`results/metrics/grand_7dataset_scale_summary.csv`, `results/plots/grand_7dataset_Figure_4_scale_laws.png`):
 
@@ -425,6 +434,9 @@ Extending the evaluation across four orders of corpus magnitude uncovers a strik
 
 * **Weakening Compression at Web Scale:** As corpora grow toward millions of documents, neural spread compression declines from **81–86%** down to **30.1%** (`MS MARCO`) and **49.9%** (`NQ`). Why? At multi-million scale, weak feedback ($F_1$ or ungrounded $F_6$) permanently misses relevant documents from the top-100 pool or floods it with noise, creating an irreparable bottleneck for the reranker.
 * **Why $F_4$ Wins at Multimillion Scale:** Grounding HyDE passages with Rocchio ($F_4$) achieves higher Recall@100 than HyDE+RM3 ($F_5$) on every million-scale collection (`0.8783 vs 0.8425` on NQ; `0.9379 vs 0.9290` on FEVER; `0.6900 vs 0.6775` on MS MARCO), elevating $F_4$ to #1 overall across the full 7-dataset suite.
+
+![Corpus Scaling Laws Across 4 Orders of Magnitude](../results/plots/grand_7dataset_Figure_4_scale_laws.png)
+*Figure 4: Scaling laws from 3.6K to 8.84M documents showing declining spread compression (left) and post-reranking survival gains (right).*
 
 ---
 
@@ -476,7 +488,7 @@ Based on our 7-dataset scaling study (3.6K to 8.84M documents), we propose the f
 
 1. **Use Hybrid Grounded Feedback ($F_4$ at Multimillion Scale, $F_5$ on Noisy Small/Medium Corpora):** Standalone classical PRF ($F_1, F_2$) breaks down on large web passage corpora (`MS MARCO`: $0.3811 / 0.3932$ vs $0.4045$), while ungrounded HyDE ($F_3$) risks precision drift. Grounding HyDE passages with **Rocchio ($F_4$)** leads overall across 7 datasets (**$0.5639$ BM25 / $0.5626$ QLD**), while **HyDE+RM3 ($F_5$)** ties closely ($0.5637$) with **100.0% drift repair**.
 2. **Scale Candidate Depth to Corpus Scale and Precision:**
-   * For **compact corpora** (`SciFact`, `NFCorpus`) and high-precision claim checks with strong feedback (`FEVER $F_4$`), cap candidate depth at **$k = 20$** to prevent lexical distractors and slash GPU inference by **80%**.
+   * For **compact corpora** (`SciFact`, `NFCorpus`) and high-precision claim checks with strong feedback (FEVER $F_4$), cap candidate depth at **$k = 20$** to prevent lexical distractors and slash GPU inference by **80%**.
    * For **large web-scale collections** (`NQ` 2.68M, `MS MARCO` 8.84M) and diffuse corpora (`TREC-COVID`, `FiQA`), use candidate depth **$k \ge 100$**, where first-stage candidate Recall@100 governs final accuracy.
 3. **Cross-Encoders as Safety Nets:** Neural reranking acts as an automatic drift firewall, repairing 94%–100% of first-stage PRF drift failures because scoring is anchored strictly to the original query text.
 

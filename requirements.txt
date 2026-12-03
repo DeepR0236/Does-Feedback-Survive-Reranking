@@ -8,6 +8,7 @@ torchaudio
 
 # Data processing, scientific computing and visualization
 pandas
+pyarrow
 numpy
 scipy
 matplotlib
