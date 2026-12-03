@@ -5,7 +5,7 @@
 **Dhirubhai Ambani University (DAU / DA-IICT)**  
 **Author:** Deep Raval (Student ID: 202303058)  
 **Date:** December 2026  
-**Repository:** [GitHub: Does-Feedback-Survive-Reranking](https://github.com/DeepR0236/Does-Feedback-Survive-Reranking)
+**Repository:** [https://github.com/DeepR0236/Does-Feedback-Survive-Reranking](https://github.com/DeepR0236/Does-Feedback-Survive-Reranking)
 
 ---
 
